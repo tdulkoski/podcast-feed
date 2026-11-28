@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Chris Williamson - Jensen Huang Returns, GTA VI &amp; Hailey Bieber’s Rhode Rage - Rabbit Hole #7</title>
+      <guid isPermaLink="false">notion-4260bbb0-ca77-8106-964e-f1dae2ec1fd7</guid>
+      <pubDate>Sat, 28 Nov 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4260bbb0-ca77-8106-964e-f1dae2ec1fd7/4260bbb0-ca77-8106-964e-f1dae2ec1fd7.mp3" length="8275968" type="audio/mpeg"/>
+      <itunes:duration>513</itunes:duration>
+    </item>
+    <item>
       <title>Morgan Stanley's Andrew Slimmon on Following the Earnings, Not the Headlines</title>
       <guid isPermaLink="false">notion-4250bbb0-ca77-8167-8dd2-d5e5b6f9957e</guid>
       <pubDate>Fri, 27 Nov 2026 14:27:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Tue, 17 Nov 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-41c0bbb0-ca77-819d-ad65-c090485c7203/41c0bbb0-ca77-819d-ad65-c090485c7203.mp3" length="6965376" type="audio/mpeg"/>
       <itunes:duration>383</itunes:duration>
-    </item>
-    <item>
-      <title>Generation Uncoupled: What's Separating the Sexes? (Daniel Cox)</title>
-      <guid isPermaLink="false">notion-41b0bbb0-ca77-8164-ac30-ca4e51f6e969</guid>
-      <pubDate>Tue, 17 Nov 2026 11:57:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-41b0bbb0-ca77-8164-ac30-ca4e51f6e969/41b0bbb0-ca77-8164-ac30-ca4e51f6e969.mp3" length="4227456" type="audio/mpeg"/>
-      <itunes:duration>262</itunes:duration>
     </item>
   </channel>
 </rss>
