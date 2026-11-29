@@ -19,6 +19,13 @@
       <itunes:duration>380</itunes:duration>
     </item>
     <item>
+      <title>The AI Daily Brief - How People Are Using AI to Build Personal Software</title>
+      <guid isPermaLink="false">notion-4270bbb0-ca77-81bf-86c1-e27357f804f1</guid>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4270bbb0-ca77-81bf-86c1-e27357f804f1/4270bbb0-ca77-81bf-86c1-e27357f804f1.mp3" length="6392448" type="audio/mpeg"/>
+      <itunes:duration>393</itunes:duration>
+    </item>
+    <item>
       <title>How Do You Rebuild a Life You Burned Down? A.J. Daulerio</title>
       <guid isPermaLink="false">notion-4260bbb0-ca77-811f-a682-f0d1a8486f3b</guid>
       <pubDate>Sat, 28 Nov 2026 21:21:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Tue, 17 Nov 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-41b0bbb0-ca77-81d3-aae7-d5299aa5ae2c/41b0bbb0-ca77-81d3-aae7-d5299aa5ae2c.mp3" length="7080576" type="audio/mpeg"/>
       <itunes:duration>417</itunes:duration>
-    </item>
-    <item>
-      <title>Every - We Tested OpenAI's GPT-6.2 Astra For 2 Weeks</title>
-      <guid isPermaLink="false">notion-41b0bbb0-ca77-8186-ad8c-e19d973116eb</guid>
-      <pubDate>Tue, 17 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-41b0bbb0-ca77-8186-ad8c-e19d973116eb/41b0bbb0-ca77-8186-ad8c-e19d973116eb.mp3" length="6004992" type="audio/mpeg"/>
-      <itunes:duration>377</itunes:duration>
     </item>
   </channel>
 </rss>
