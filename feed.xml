@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Whose Game Are You Playing? T. Nguyen on Games, Metrics and Value Capture</title>
+      <guid isPermaLink="false">notion-4270bbb0-ca77-8180-9ad5-f8933f921b6a</guid>
+      <pubDate>Sun, 29 Nov 2026 13:07:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4270bbb0-ca77-8180-9ad5-f8933f921b6a/4270bbb0-ca77-8180-9ad5-f8933f921b6a.mp3" length="5784192" type="audio/mpeg"/>
+      <itunes:duration>380</itunes:duration>
+    </item>
+    <item>
       <title>How Do You Rebuild a Life You Burned Down? A.J. Daulerio</title>
       <guid isPermaLink="false">notion-4260bbb0-ca77-811f-a682-f0d1a8486f3b</guid>
       <pubDate>Sat, 28 Nov 2026 21:21:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Tue, 17 Nov 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-41b0bbb0-ca77-8186-ad8c-e19d973116eb/41b0bbb0-ca77-8186-ad8c-e19d973116eb.mp3" length="6004992" type="audio/mpeg"/>
       <itunes:duration>377</itunes:duration>
-    </item>
-    <item>
-      <title>The AI Daily Brief - 5 Questions Shaping AI This Week</title>
-      <guid isPermaLink="false">notion-41c0bbb0-ca77-8120-9ed1-d46df6068452</guid>
-      <pubDate>Tue, 17 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-41c0bbb0-ca77-8120-9ed1-d46df6068452/41c0bbb0-ca77-8120-9ed1-d46df6068452.mp3" length="6063360" type="audio/mpeg"/>
-      <itunes:duration>360</itunes:duration>
     </item>
   </channel>
 </rss>
