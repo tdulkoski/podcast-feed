@@ -26,6 +26,13 @@
       <itunes:duration>384</itunes:duration>
     </item>
     <item>
+      <title>Chris Williamson - Self-Doubt, Irish Shame &amp; The Need To Be Liked – Mike Rice</title>
+      <guid isPermaLink="false">notion-4280bbb0-ca77-81c6-af56-cde7a5ff64f9</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4280bbb0-ca77-81c6-af56-cde7a5ff64f9/4280bbb0-ca77-81c6-af56-cde7a5ff64f9.mp3" length="7656192" type="audio/mpeg"/>
+      <itunes:duration>486</itunes:duration>
+    </item>
+    <item>
       <title>The Science Behind Going Sub-2 in the Marathon (and Five Other Performance Topics)</title>
       <guid isPermaLink="false">notion-4280bbb0-ca77-8154-9677-f93351f110fa</guid>
       <pubDate>Mon, 30 Nov 2026 01:38:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Wed, 18 Nov 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-41c0bbb0-ca77-8120-8609-ebaf8ce277fb/41c0bbb0-ca77-8120-8609-ebaf8ce277fb.mp3" length="7633152" type="audio/mpeg"/>
       <itunes:duration>434</itunes:duration>
-    </item>
-    <item>
-      <title>Animal Spirits - The Biggest Losers of the Year | Animal Spirits 490</title>
-      <guid isPermaLink="false">notion-41c0bbb0-ca77-81c3-b99c-f0a6397abb50</guid>
-      <pubDate>Wed, 18 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-41c0bbb0-ca77-81c3-b99c-f0a6397abb50/41c0bbb0-ca77-81c3-b99c-f0a6397abb50.mp3" length="8020224" type="audio/mpeg"/>
-      <itunes:duration>514</itunes:duration>
     </item>
   </channel>
 </rss>
