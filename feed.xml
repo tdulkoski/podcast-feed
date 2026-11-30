@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>The Science Behind Going Sub-2 in the Marathon (and Five Other Performance Topics)</title>
+      <guid isPermaLink="false">notion-4280bbb0-ca77-8154-9677-f93351f110fa</guid>
+      <pubDate>Mon, 30 Nov 2026 01:38:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4280bbb0-ca77-8154-9677-f93351f110fa/4280bbb0-ca77-8154-9677-f93351f110fa.mp3" length="5154432" type="audio/mpeg"/>
+      <itunes:duration>286</itunes:duration>
+    </item>
+    <item>
       <title>Whose Game Are You Playing? T. Nguyen on Games, Metrics and Value Capture</title>
       <guid isPermaLink="false">notion-4270bbb0-ca77-8180-9ad5-f8933f921b6a</guid>
       <pubDate>Sun, 29 Nov 2026 13:07:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Wed, 18 Nov 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-41c0bbb0-ca77-8119-a1be-c50a657a6294/41c0bbb0-ca77-8119-a1be-c50a657a6294.mp3" length="6819840" type="audio/mpeg"/>
       <itunes:duration>416</itunes:duration>
-    </item>
-    <item>
-      <title>The AI Daily Brief - 5 Questions Shaping AI This Week</title>
-      <guid isPermaLink="false">notion-41b0bbb0-ca77-81d3-aae7-d5299aa5ae2c</guid>
-      <pubDate>Tue, 17 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-41b0bbb0-ca77-81d3-aae7-d5299aa5ae2c/41b0bbb0-ca77-81d3-aae7-d5299aa5ae2c.mp3" length="7080576" type="audio/mpeg"/>
-      <itunes:duration>417</itunes:duration>
     </item>
   </channel>
 </rss>
