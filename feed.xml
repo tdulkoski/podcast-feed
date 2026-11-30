@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Peter Attia, MD - 417 ‒ AI in healthcare: the potential to transform patient care and drug discovery, &amp; much more</title>
+      <guid isPermaLink="false">notion-4280bbb0-ca77-8105-9f3a-ddc56cd90fa3</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4280bbb0-ca77-8105-9f3a-ddc56cd90fa3/4280bbb0-ca77-8105-9f3a-ddc56cd90fa3.mp3" length="9689472" type="audio/mpeg"/>
+      <itunes:duration>570</itunes:duration>
+    </item>
+    <item>
       <title>The Science Behind Going Sub-2 in the Marathon (and Five Other Performance Topics)</title>
       <guid isPermaLink="false">notion-4280bbb0-ca77-8154-9677-f93351f110fa</guid>
       <pubDate>Mon, 30 Nov 2026 01:38:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Wed, 18 Nov 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-41c0bbb0-ca77-8112-b48e-f441e7e0dccf/41c0bbb0-ca77-8112-b48e-f441e7e0dccf.mp3" length="6352896" type="audio/mpeg"/>
       <itunes:duration>393</itunes:duration>
-    </item>
-    <item>
-      <title>The AI Daily Brief - Why the AI Kids Hate Astra 6.2</title>
-      <guid isPermaLink="false">notion-41c0bbb0-ca77-8119-a1be-c50a657a6294</guid>
-      <pubDate>Wed, 18 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-41c0bbb0-ca77-8119-a1be-c50a657a6294/41c0bbb0-ca77-8119-a1be-c50a657a6294.mp3" length="6819840" type="audio/mpeg"/>
-      <itunes:duration>416</itunes:duration>
     </item>
   </channel>
 </rss>
