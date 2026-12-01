@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Every - The Case for a $1B One-person Company</title>
+      <guid isPermaLink="false">notion-4290bbb0-ca77-81be-bff6-f72dbb971ec2</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4290bbb0-ca77-81be-bff6-f72dbb971ec2/4290bbb0-ca77-81be-bff6-f72dbb971ec2.mp3" length="7764864" type="audio/mpeg"/>
+      <itunes:duration>494</itunes:duration>
+    </item>
+    <item>
       <title>Peter Attia, MD - 417 ‒ AI in healthcare: the potential to transform patient care and drug discovery, &amp; much more</title>
       <guid isPermaLink="false">notion-4280bbb0-ca77-8105-9f3a-ddc56cd90fa3</guid>
       <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Thu, 19 Nov 2026 01:13:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-41d0bbb0-ca77-8143-a1df-fb8e755ba7aa/41d0bbb0-ca77-8143-a1df-fb8e755ba7aa.mp3" length="4896768" type="audio/mpeg"/>
       <itunes:duration>282</itunes:duration>
-    </item>
-    <item>
-      <title>Barbell Medicine: The Collagen Protein Update</title>
-      <guid isPermaLink="false">notion-41c0bbb0-ca77-81a9-909b-c6c43a333575</guid>
-      <pubDate>Wed, 18 Nov 2026 20:34:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-41c0bbb0-ca77-81a9-909b-c6c43a333575/41c0bbb0-ca77-81a9-909b-c6c43a333575.mp3" length="6686976" type="audio/mpeg"/>
-      <itunes:duration>413</itunes:duration>
     </item>
   </channel>
 </rss>
