@@ -12,6 +12,20 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Security Now - Did AI Crack Quantum Crypto? - The Cryptography Incident Review Group's Assessment</title>
+      <guid isPermaLink="false">notion-42a0bbb0-ca77-8140-b728-ea5485500f27</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42a0bbb0-ca77-8140-b728-ea5485500f27/42a0bbb0-ca77-8140-b728-ea5485500f27.mp3" length="6341760" type="audio/mpeg"/>
+      <itunes:duration>354</itunes:duration>
+    </item>
+    <item>
+      <title>End the Chaos: Systems and Habits That Bring Order, Joy and Connection to Your Family Life (Blake Allsmith)</title>
+      <guid isPermaLink="false">notion-42a0bbb0-ca77-8138-8c0b-d0c1936a2893</guid>
+      <pubDate>Wed, 02 Dec 2026 10:36:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42a0bbb0-ca77-8138-8c0b-d0c1936a2893/42a0bbb0-ca77-8138-8c0b-d0c1936a2893.mp3" length="4550400" type="audio/mpeg"/>
+      <itunes:duration>313</itunes:duration>
+    </item>
+    <item>
       <title>Every - The Case for a $1B One-person Company</title>
       <guid isPermaLink="false">notion-4290bbb0-ca77-81be-bff6-f72dbb971ec2</guid>
       <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
@@ -346,20 +360,6 @@
       <pubDate>Thu, 19 Nov 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-41d0bbb0-ca77-8177-9c51-fd60b4cceb14/41d0bbb0-ca77-8177-9c51-fd60b4cceb14.mp3" length="5824512" type="audio/mpeg"/>
       <itunes:duration>340</itunes:duration>
-    </item>
-    <item>
-      <title>Intelligent Machines Podcast - I Like Money Bro - Global Chip Games</title>
-      <guid isPermaLink="false">notion-41d0bbb0-ca77-8134-95d0-ee1374d6ce77</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-41d0bbb0-ca77-8134-95d0-ee1374d6ce77/41d0bbb0-ca77-8134-95d0-ee1374d6ce77.mp3" length="7352448" type="audio/mpeg"/>
-      <itunes:duration>445</itunes:duration>
-    </item>
-    <item>
-      <title>Chris Williamson - What We Get Wrong About Angry Young Men - Ashley Walters (4K)</title>
-      <guid isPermaLink="false">notion-41d0bbb0-ca77-8127-8214-e8dd21d90d44</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-41d0bbb0-ca77-8127-8214-e8dd21d90d44/41d0bbb0-ca77-8127-8214-e8dd21d90d44.mp3" length="6164352" type="audio/mpeg"/>
-      <itunes:duration>424</itunes:duration>
     </item>
   </channel>
 </rss>
