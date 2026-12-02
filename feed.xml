@@ -26,6 +26,20 @@
       <itunes:duration>453</itunes:duration>
     </item>
     <item>
+      <title>Every - How to Get Your Team to Use AI</title>
+      <guid isPermaLink="false">notion-4290bbb0-ca77-810a-8229-fe444ad4581c</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4290bbb0-ca77-810a-8229-fe444ad4581c/4290bbb0-ca77-810a-8229-fe444ad4581c.mp3" length="1857408" type="audio/mpeg"/>
+      <itunes:duration>120</itunes:duration>
+    </item>
+    <item>
+      <title>The AI Daily Brief - People Must Remain in Control of the Future</title>
+      <guid isPermaLink="false">notion-4290bbb0-ca77-812b-acbb-e1b287913579</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4290bbb0-ca77-812b-acbb-e1b287913579/4290bbb0-ca77-812b-acbb-e1b287913579.mp3" length="7951104" type="audio/mpeg"/>
+      <itunes:duration>464</itunes:duration>
+    </item>
+    <item>
       <title>Peter Attia, MD - 417 ‒ AI in healthcare: the potential to transform patient care and drug discovery, &amp; much more</title>
       <guid isPermaLink="false">notion-4280bbb0-ca77-8105-9f3a-ddc56cd90fa3</guid>
       <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
@@ -346,20 +360,6 @@
       <pubDate>Thu, 19 Nov 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-41d0bbb0-ca77-8127-8214-e8dd21d90d44/41d0bbb0-ca77-8127-8214-e8dd21d90d44.mp3" length="6164352" type="audio/mpeg"/>
       <itunes:duration>424</itunes:duration>
-    </item>
-    <item>
-      <title>Real Python - Git for Beginners: Your First Repo in 6 Minutes</title>
-      <guid isPermaLink="false">notion-41d0bbb0-ca77-81cc-949c-f360da1ede22</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-41d0bbb0-ca77-81cc-949c-f360da1ede22/41d0bbb0-ca77-81cc-949c-f360da1ede22.mp3" length="3618816" type="audio/mpeg"/>
-      <itunes:duration>232</itunes:duration>
-    </item>
-    <item>
-      <title>The AI Daily Brief - The 10 Biggest Days in AI History</title>
-      <guid isPermaLink="false">notion-41d0bbb0-ca77-8120-a145-f3477d62665e</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-41d0bbb0-ca77-8120-a145-f3477d62665e/41d0bbb0-ca77-8120-a145-f3477d62665e.mp3" length="7718400" type="audio/mpeg"/>
-      <itunes:duration>451</itunes:duration>
     </item>
   </channel>
 </rss>
