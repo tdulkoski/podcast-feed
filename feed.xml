@@ -26,6 +26,34 @@
       <itunes:duration>416</itunes:duration>
     </item>
     <item>
+      <title>Every - How to Run a Conference With Notion and Agents</title>
+      <guid isPermaLink="false">notion-42b0bbb0-ca77-81a6-b687-e9bcaedb812a</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42b0bbb0-ca77-81a6-b687-e9bcaedb812a/42b0bbb0-ca77-81a6-b687-e9bcaedb812a.mp3" length="6107904" type="audio/mpeg"/>
+      <itunes:duration>394</itunes:duration>
+    </item>
+    <item>
+      <title>Real Python - Altair vs Matplotlib: Declarative Charts in Python</title>
+      <guid isPermaLink="false">notion-42b0bbb0-ca77-818f-b92f-ec4aae29930a</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42b0bbb0-ca77-818f-b92f-ec4aae29930a/42b0bbb0-ca77-818f-b92f-ec4aae29930a.mp3" length="4620672" type="audio/mpeg"/>
+      <itunes:duration>276</itunes:duration>
+    </item>
+    <item>
+      <title>Animal Spirits - Remembering Warren Buffett | Animal Spirits</title>
+      <guid isPermaLink="false">notion-42b0bbb0-ca77-8120-a66d-e6508f25a406</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42b0bbb0-ca77-8120-a66d-e6508f25a406/42b0bbb0-ca77-8120-a66d-e6508f25a406.mp3" length="7298304" type="audio/mpeg"/>
+      <itunes:duration>459</itunes:duration>
+    </item>
+    <item>
+      <title>The AI Daily Brief - Why OpenAI and Anthropic Must Release Their Secret Models</title>
+      <guid isPermaLink="false">notion-42b0bbb0-ca77-8190-af41-dc627f65c5ee</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42b0bbb0-ca77-8190-af41-dc627f65c5ee/42b0bbb0-ca77-8190-af41-dc627f65c5ee.mp3" length="6489216" type="audio/mpeg"/>
+      <itunes:duration>386</itunes:duration>
+    </item>
+    <item>
       <title>Episode 216: VulnOps, A Call to Automated Remediation</title>
       <guid isPermaLink="false">notion-42a0bbb0-ca77-8167-8668-dc2048ab6c9d</guid>
       <pubDate>Wed, 02 Dec 2026 12:23:00 +0000</pubDate>
@@ -332,34 +360,6 @@
       <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4210bbb0-ca77-819c-b293-f2dc23a05689/4210bbb0-ca77-819c-b293-f2dc23a05689.mp3" length="5042304" type="audio/mpeg"/>
       <itunes:duration>311</itunes:duration>
-    </item>
-    <item>
-      <title>7-Minute Security: How Not to Sell Your Security Company (Part 23)</title>
-      <guid isPermaLink="false">notion-4200bbb0-ca77-8108-b845-ce4459e783e8</guid>
-      <pubDate>Sun, 22 Nov 2026 12:56:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4200bbb0-ca77-8108-b845-ce4459e783e8/4200bbb0-ca77-8108-b845-ce4459e783e8.mp3" length="3687552" type="audio/mpeg"/>
-      <itunes:duration>250</itunes:duration>
-    </item>
-    <item>
-      <title>Chris Williamson - The Perfect Storm Reshaping The Global Economy - Steve Keen (4K)</title>
-      <guid isPermaLink="false">notion-41f0bbb0-ca77-81c2-bc36-d3499479007a</guid>
-      <pubDate>Sat, 21 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-41f0bbb0-ca77-81c2-bc36-d3499479007a/41f0bbb0-ca77-81c2-bc36-d3499479007a.mp3" length="6138624" type="audio/mpeg"/>
-      <itunes:duration>372</itunes:duration>
-    </item>
-    <item>
-      <title>Freakonomics Radio: Build Baby Build (Part 2), Housing and Fertility</title>
-      <guid isPermaLink="false">notion-41f0bbb0-ca77-812f-94ee-cdcf063af823</guid>
-      <pubDate>Sat, 21 Nov 2026 00:49:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-41f0bbb0-ca77-812f-94ee-cdcf063af823/41f0bbb0-ca77-812f-94ee-cdcf063af823.mp3" length="5678976" type="audio/mpeg"/>
-      <itunes:duration>350</itunes:duration>
-    </item>
-    <item>
-      <title>Barbell Medicine: Is It Really Just Calories In, Calories Out? Metabolism, Insulin, Hormones, and Why Counting Fails</title>
-      <guid isPermaLink="false">notion-41e0bbb0-ca77-811a-8445-ded310e3ab4c</guid>
-      <pubDate>Fri, 20 Nov 2026 13:33:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-41e0bbb0-ca77-811a-8445-ded310e3ab4c/41e0bbb0-ca77-811a-8445-ded310e3ab4c.mp3" length="6504192" type="audio/mpeg"/>
-      <itunes:duration>405</itunes:duration>
     </item>
   </channel>
 </rss>
