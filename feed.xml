@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Intelligent Machines Podcast - They Call Me Baba - Jensen Huang's Testimony at Capitol Hill</title>
+      <guid isPermaLink="false">notion-42b0bbb0-ca77-81bd-b851-e3fe8646a223</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42b0bbb0-ca77-81bd-b851-e3fe8646a223/42b0bbb0-ca77-81bd-b851-e3fe8646a223.mp3" length="6434688" type="audio/mpeg"/>
+      <itunes:duration>376</itunes:duration>
+    </item>
+    <item>
       <title>Episode 216: VulnOps, A Call to Automated Remediation</title>
       <guid isPermaLink="false">notion-42a0bbb0-ca77-8167-8668-dc2048ab6c9d</guid>
       <pubDate>Wed, 02 Dec 2026 12:23:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Fri, 20 Nov 2026 13:32:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-41e0bbb0-ca77-81b4-8e25-c6b2e1b6a515/41e0bbb0-ca77-81b4-8e25-c6b2e1b6a515.mp3" length="5759616" type="audio/mpeg"/>
       <itunes:duration>353</itunes:duration>
-    </item>
-    <item>
-      <title>Barbell Medicine: Lifting and Longevity, GLP-1s and Mood, Protein and Keto, and Training with Chronic Fatigue Syndrome</title>
-      <guid isPermaLink="false">notion-41e0bbb0-ca77-818e-bda6-d3e101e0d97f</guid>
-      <pubDate>Fri, 20 Nov 2026 13:32:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-41e0bbb0-ca77-818e-bda6-d3e101e0d97f/41e0bbb0-ca77-818e-bda6-d3e101e0d97f.mp3" length="6048000" type="audio/mpeg"/>
-      <itunes:duration>365</itunes:duration>
     </item>
   </channel>
 </rss>
