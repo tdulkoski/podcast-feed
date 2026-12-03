@@ -33,6 +33,20 @@
       <itunes:duration>364</itunes:duration>
     </item>
     <item>
+      <title>Animal Spirits - The Economy Is Booming | Animal Spirits 493</title>
+      <guid isPermaLink="false">notion-42a0bbb0-ca77-811c-8fe1-c100135b038a</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42a0bbb0-ca77-811c-8fe1-c100135b038a/42a0bbb0-ca77-811c-8fe1-c100135b038a.mp3" length="7121664" type="audio/mpeg"/>
+      <itunes:duration>456</itunes:duration>
+    </item>
+    <item>
+      <title>The AI Daily Brief - Bezos is Back with America's Best Open AI Model</title>
+      <guid isPermaLink="false">notion-42a0bbb0-ca77-8116-b5cc-f5210478edc8</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42a0bbb0-ca77-8116-b5cc-f5210478edc8/42a0bbb0-ca77-8116-b5cc-f5210478edc8.mp3" length="6948480" type="audio/mpeg"/>
+      <itunes:duration>417</itunes:duration>
+    </item>
+    <item>
       <title>End the Chaos: Systems and Habits That Bring Order, Joy and Connection to Your Family Life (Blake Allsmith)</title>
       <guid isPermaLink="false">notion-42a0bbb0-ca77-8138-8c0b-d0c1936a2893</guid>
       <pubDate>Wed, 02 Dec 2026 10:36:00 +0000</pubDate>
@@ -346,20 +360,6 @@
       <pubDate>Fri, 20 Nov 2026 13:32:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-41e0bbb0-ca77-818e-bda6-d3e101e0d97f/41e0bbb0-ca77-818e-bda6-d3e101e0d97f.mp3" length="6048000" type="audio/mpeg"/>
       <itunes:duration>365</itunes:duration>
-    </item>
-    <item>
-      <title>Barbell Medicine: The Man Who Couldn't Stop Gaining Weight (Medical Mystery)</title>
-      <guid isPermaLink="false">notion-41e0bbb0-ca77-8179-9fe4-fb3e4e7aa96a</guid>
-      <pubDate>Fri, 20 Nov 2026 13:31:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-41e0bbb0-ca77-8179-9fe4-fb3e4e7aa96a/41e0bbb0-ca77-8179-9fe4-fb3e4e7aa96a.mp3" length="5121024" type="audio/mpeg"/>
-      <itunes:duration>301</itunes:duration>
-    </item>
-    <item>
-      <title>The AI Daily Brief - Why Some Are Claiming Gemini Neon is Better than Fable</title>
-      <guid isPermaLink="false">notion-41e0bbb0-ca77-8192-810e-e73fa20fbd77</guid>
-      <pubDate>Fri, 20 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-41e0bbb0-ca77-8192-810e-e73fa20fbd77/41e0bbb0-ca77-8192-810e-e73fa20fbd77.mp3" length="6236160" type="audio/mpeg"/>
-      <itunes:duration>390</itunes:duration>
     </item>
   </channel>
 </rss>
