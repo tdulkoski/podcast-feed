@@ -19,6 +19,13 @@
       <itunes:duration>376</itunes:duration>
     </item>
     <item>
+      <title>Chris Williamson - The Terrifying Reality Of Life In A Medieval Castle - Dan Jones (4K)</title>
+      <guid isPermaLink="false">notion-42b0bbb0-ca77-8104-853b-cb9ea4eba7d9</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42b0bbb0-ca77-8104-853b-cb9ea4eba7d9/42b0bbb0-ca77-8104-853b-cb9ea4eba7d9.mp3" length="7055232" type="audio/mpeg"/>
+      <itunes:duration>416</itunes:duration>
+    </item>
+    <item>
       <title>Episode 216: VulnOps, A Call to Automated Remediation</title>
       <guid isPermaLink="false">notion-42a0bbb0-ca77-8167-8668-dc2048ab6c9d</guid>
       <pubDate>Wed, 02 Dec 2026 12:23:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Fri, 20 Nov 2026 13:33:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-41e0bbb0-ca77-811a-8445-ded310e3ab4c/41e0bbb0-ca77-811a-8445-ded310e3ab4c.mp3" length="6504192" type="audio/mpeg"/>
       <itunes:duration>405</itunes:duration>
-    </item>
-    <item>
-      <title>Barbell Medicine: Is Obesity a Willpower Problem? The Biology of Weight, Diets, and GLP-1s</title>
-      <guid isPermaLink="false">notion-41e0bbb0-ca77-81b4-8e25-c6b2e1b6a515</guid>
-      <pubDate>Fri, 20 Nov 2026 13:32:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-41e0bbb0-ca77-81b4-8e25-c6b2e1b6a515/41e0bbb0-ca77-81b4-8e25-c6b2e1b6a515.mp3" length="5759616" type="audio/mpeg"/>
-      <itunes:duration>353</itunes:duration>
     </item>
   </channel>
 </rss>
