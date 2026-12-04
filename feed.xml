@@ -19,6 +19,20 @@
       <itunes:duration>378</itunes:duration>
     </item>
     <item>
+      <title>Every - Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried</title>
+      <guid isPermaLink="false">notion-42c0bbb0-ca77-8153-b541-e3866ea6e9bd</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42c0bbb0-ca77-8153-b541-e3866ea6e9bd/42c0bbb0-ca77-8153-b541-e3866ea6e9bd.mp3" length="7329792" type="audio/mpeg"/>
+      <itunes:duration>470</itunes:duration>
+    </item>
+    <item>
+      <title>Real Python - Exploring Positron: Data Science Focused IDE | Real Python Podcast #321</title>
+      <guid isPermaLink="false">notion-42c0bbb0-ca77-8118-b531-c78211e62851</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42c0bbb0-ca77-8118-b531-c78211e62851/42c0bbb0-ca77-8118-b531-c78211e62851.mp3" length="6736896" type="audio/mpeg"/>
+      <itunes:duration>420</itunes:duration>
+    </item>
+    <item>
       <title>Intelligent Machines Podcast - They Call Me Baba - Jensen Huang's Testimony at Capitol Hill</title>
       <guid isPermaLink="false">notion-42b0bbb0-ca77-81bd-b851-e3fe8646a223</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
@@ -346,20 +360,6 @@
       <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4210bbb0-ca77-817b-8e21-e5f34de2849e/4210bbb0-ca77-817b-8e21-e5f34de2849e.mp3" length="6195456" type="audio/mpeg"/>
       <itunes:duration>411</itunes:duration>
-    </item>
-    <item>
-      <title>Chris Williamson - History Is Much Dumber Than You Think - Fin Taylor &amp; Horatio Gould (4K)</title>
-      <guid isPermaLink="false">notion-4210bbb0-ca77-81ef-9bda-ef5be9ce0d2e</guid>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4210bbb0-ca77-81ef-9bda-ef5be9ce0d2e/4210bbb0-ca77-81ef-9bda-ef5be9ce0d2e.mp3" length="5705088" type="audio/mpeg"/>
-      <itunes:duration>353</itunes:duration>
-    </item>
-    <item>
-      <title>The AI Daily Brief - When AI Labs Rival Nations</title>
-      <guid isPermaLink="false">notion-4210bbb0-ca77-812b-84f6-da8047d14aeb</guid>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4210bbb0-ca77-812b-84f6-da8047d14aeb/4210bbb0-ca77-812b-84f6-da8047d14aeb.mp3" length="6240000" type="audio/mpeg"/>
-      <itunes:duration>378</itunes:duration>
     </item>
   </channel>
 </rss>
