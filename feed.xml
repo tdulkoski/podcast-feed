@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Windows Weekly - Covered in Oil and Glitter - Windows 27H2, New Xbox CLI, Nvidia’s Hot Seat</title>
+      <guid isPermaLink="false">notion-42c0bbb0-ca77-811a-8cd0-c034f508a1ae</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42c0bbb0-ca77-811a-8cd0-c034f508a1ae/42c0bbb0-ca77-811a-8cd0-c034f508a1ae.mp3" length="6582912" type="audio/mpeg"/>
+      <itunes:duration>378</itunes:duration>
+    </item>
+    <item>
       <title>Intelligent Machines Podcast - They Call Me Baba - Jensen Huang's Testimony at Capitol Hill</title>
       <guid isPermaLink="false">notion-42b0bbb0-ca77-81bd-b851-e3fe8646a223</guid>
       <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4210bbb0-ca77-812b-84f6-da8047d14aeb/4210bbb0-ca77-812b-84f6-da8047d14aeb.mp3" length="6240000" type="audio/mpeg"/>
       <itunes:duration>378</itunes:duration>
-    </item>
-    <item>
-      <title>The AI Daily Brief - Jensen is Back as CEO After White House Advocacy</title>
-      <guid isPermaLink="false">notion-4210bbb0-ca77-819c-b293-f2dc23a05689</guid>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4210bbb0-ca77-819c-b293-f2dc23a05689/4210bbb0-ca77-819c-b293-f2dc23a05689.mp3" length="5042304" type="audio/mpeg"/>
-      <itunes:duration>311</itunes:duration>
     </item>
   </channel>
 </rss>
