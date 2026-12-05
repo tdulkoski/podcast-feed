@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Meb Faber Show: Thomas Reiner on Dilution, Robotaxis, and Airline Loyalty</title>
+      <guid isPermaLink="false">notion-42d0bbb0-ca77-8166-b33e-ed68ebea8e9f</guid>
+      <pubDate>Sat, 05 Dec 2026 01:29:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42d0bbb0-ca77-8166-b33e-ed68ebea8e9f/42d0bbb0-ca77-8166-b33e-ed68ebea8e9f.mp3" length="5783040" type="audio/mpeg"/>
+      <itunes:duration>347</itunes:duration>
+    </item>
+    <item>
       <title>Windows Weekly - Covered in Oil and Glitter - Windows 27H2, New Xbox CLI, Nvidia’s Hot Seat</title>
       <guid isPermaLink="false">notion-42c0bbb0-ca77-811a-8cd0-c034f508a1ae</guid>
       <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
@@ -31,6 +38,20 @@
       <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42c0bbb0-ca77-8118-b531-c78211e62851/42c0bbb0-ca77-8118-b531-c78211e62851.mp3" length="6736896" type="audio/mpeg"/>
       <itunes:duration>420</itunes:duration>
+    </item>
+    <item>
+      <title>Every - Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried</title>
+      <guid isPermaLink="false">notion-42c0bbb0-ca77-8135-bceb-d5a2e256ec0e</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42c0bbb0-ca77-8135-bceb-d5a2e256ec0e/42c0bbb0-ca77-8135-bceb-d5a2e256ec0e.mp3" length="7657344" type="audio/mpeg"/>
+      <itunes:duration>516</itunes:duration>
+    </item>
+    <item>
+      <title>The AI Daily Brief - AI Cryptography Threat</title>
+      <guid isPermaLink="false">notion-42c0bbb0-ca77-81fc-8058-f350ef0fa4ea</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42c0bbb0-ca77-81fc-8058-f350ef0fa4ea/42c0bbb0-ca77-81fc-8058-f350ef0fa4ea.mp3" length="7442688" type="audio/mpeg"/>
+      <itunes:duration>435</itunes:duration>
     </item>
     <item>
       <title>Intelligent Machines Podcast - They Call Me Baba - Jensen Huang's Testimony at Capitol Hill</title>
@@ -339,27 +360,6 @@
       <pubDate>Mon, 23 Nov 2026 19:58:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4210bbb0-ca77-81bd-884c-f73d4a3847f4/4210bbb0-ca77-81bd-884c-f73d4a3847f4.mp3" length="4695552" type="audio/mpeg"/>
       <itunes:duration>277</itunes:duration>
-    </item>
-    <item>
-      <title>The Drive: Cold Therapy, Pros, Cons, and Longevity (AMA 47 Rebroadcast)</title>
-      <guid isPermaLink="false">notion-4210bbb0-ca77-8162-a7b9-e2b66a377f2f</guid>
-      <pubDate>Mon, 23 Nov 2026 13:45:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4210bbb0-ca77-8162-a7b9-e2b66a377f2f/4210bbb0-ca77-8162-a7b9-e2b66a377f2f.mp3" length="5382912" type="audio/mpeg"/>
-      <itunes:duration>311</itunes:duration>
-    </item>
-    <item>
-      <title>EconTalk - Hubris, Humility, and the AI Revolution (with Walter Isaacson) 11/9/26</title>
-      <guid isPermaLink="false">notion-4210bbb0-ca77-814e-b717-c93efca31b51</guid>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4210bbb0-ca77-814e-b717-c93efca31b51/4210bbb0-ca77-814e-b717-c93efca31b51.mp3" length="6750720" type="audio/mpeg"/>
-      <itunes:duration>422</itunes:duration>
-    </item>
-    <item>
-      <title>Huberman Lab - Access the Power of Now to Experience Life More Fully | Eckhart Tolle</title>
-      <guid isPermaLink="false">notion-4210bbb0-ca77-817b-8e21-e5f34de2849e</guid>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4210bbb0-ca77-817b-8e21-e5f34de2849e/4210bbb0-ca77-817b-8e21-e5f34de2849e.mp3" length="6195456" type="audio/mpeg"/>
-      <itunes:duration>411</itunes:duration>
     </item>
   </channel>
 </rss>
