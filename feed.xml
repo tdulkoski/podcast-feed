@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Chris Williamson - Mould Poisoning: The Hidden Killer Destroying Your Health - Ariana Thacker</title>
+      <guid isPermaLink="false">notion-42d0bbb0-ca77-8118-9fef-fe95e8d7c181</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42d0bbb0-ca77-8118-9fef-fe95e8d7c181/42d0bbb0-ca77-8118-9fef-fe95e8d7c181.mp3" length="7317888" type="audio/mpeg"/>
+      <itunes:duration>420</itunes:duration>
+    </item>
+    <item>
       <title>Meb Faber Show: Thomas Reiner on Dilution, Robotaxis, and Airline Loyalty</title>
       <guid isPermaLink="false">notion-42d0bbb0-ca77-8166-b33e-ed68ebea8e9f</guid>
       <pubDate>Sat, 05 Dec 2026 01:29:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Tue, 24 Nov 2026 11:34:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4220bbb0-ca77-8113-9fe5-d8459ac7a980/4220bbb0-ca77-8113-9fe5-d8459ac7a980.mp3" length="4801152" type="audio/mpeg"/>
       <itunes:duration>304</itunes:duration>
-    </item>
-    <item>
-      <title>Barbell Medicine: How Well Does Creatine Actually Work? (Claim-by-Claim Analysis and the New Law)</title>
-      <guid isPermaLink="false">notion-4210bbb0-ca77-81bd-884c-f73d4a3847f4</guid>
-      <pubDate>Mon, 23 Nov 2026 19:58:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4210bbb0-ca77-81bd-884c-f73d4a3847f4/4210bbb0-ca77-81bd-884c-f73d4a3847f4.mp3" length="4695552" type="audio/mpeg"/>
-      <itunes:duration>277</itunes:duration>
     </item>
   </channel>
 </rss>
