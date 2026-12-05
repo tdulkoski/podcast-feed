@@ -12,6 +12,20 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>George Loewenstein on Misery, Emotions, and the Limits of Behavioral Economics</title>
+      <guid isPermaLink="false">notion-42d0bbb0-ca77-81d7-a6d3-f4c8098953c3</guid>
+      <pubDate>Sat, 05 Dec 2026 22:52:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42d0bbb0-ca77-81d7-a6d3-f4c8098953c3/42d0bbb0-ca77-81d7-a6d3-f4c8098953c3.mp3" length="5552640" type="audio/mpeg"/>
+      <itunes:duration>334</itunes:duration>
+    </item>
+    <item>
+      <title>Robert Greene on Charisma, Power, and the Fall of American Apparel</title>
+      <guid isPermaLink="false">notion-42d0bbb0-ca77-81be-a4f1-de73b85ee476</guid>
+      <pubDate>Sat, 05 Dec 2026 22:51:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42d0bbb0-ca77-81be-a4f1-de73b85ee476/42d0bbb0-ca77-81be-a4f1-de73b85ee476.mp3" length="2531712" type="audio/mpeg"/>
+      <itunes:duration>172</itunes:duration>
+    </item>
+    <item>
       <title>Chris Williamson - Mould Poisoning: The Hidden Killer Destroying Your Health - Ariana Thacker</title>
       <guid isPermaLink="false">notion-42d0bbb0-ca77-8118-9fef-fe95e8d7c181</guid>
       <pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate>
@@ -346,20 +360,6 @@
       <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4220bbb0-ca77-810c-925e-df89e0c2c62c/4220bbb0-ca77-810c-925e-df89e0c2c62c.mp3" length="7181184" type="audio/mpeg"/>
       <itunes:duration>449</itunes:duration>
-    </item>
-    <item>
-      <title>The AI Daily Brief - What Happens to AI Now</title>
-      <guid isPermaLink="false">notion-4220bbb0-ca77-81fd-aaff-c9d89ca7a38f</guid>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4220bbb0-ca77-81fd-aaff-c9d89ca7a38f/4220bbb0-ca77-81fd-aaff-c9d89ca7a38f.mp3" length="6047232" type="audio/mpeg"/>
-      <itunes:duration>359</itunes:duration>
-    </item>
-    <item>
-      <title>Stuff You Should Know: Protein, Yes, But How Much?</title>
-      <guid isPermaLink="false">notion-4220bbb0-ca77-8113-9fe5-d8459ac7a980</guid>
-      <pubDate>Tue, 24 Nov 2026 11:34:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4220bbb0-ca77-8113-9fe5-d8459ac7a980/4220bbb0-ca77-8113-9fe5-d8459ac7a980.mp3" length="4801152" type="audio/mpeg"/>
-      <itunes:duration>304</itunes:duration>
     </item>
   </channel>
 </rss>
