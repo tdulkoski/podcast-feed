@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>William Dalrymple on the East India Company and Today's Tech Giants</title>
+      <guid isPermaLink="false">notion-42e0bbb0-ca77-81f4-b14f-e0ba785ba888</guid>
+      <pubDate>Sun, 06 Dec 2026 17:43:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42e0bbb0-ca77-81f4-b14f-e0ba785ba888/42e0bbb0-ca77-81f4-b14f-e0ba785ba888.mp3" length="5064192" type="audio/mpeg"/>
+      <itunes:duration>316</itunes:duration>
+    </item>
+    <item>
       <title>George Loewenstein on Misery, Emotions, and the Limits of Behavioral Economics</title>
       <guid isPermaLink="false">notion-42d0bbb0-ca77-81d7-a6d3-f4c8098953c3</guid>
       <pubDate>Sat, 05 Dec 2026 22:52:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Wed, 25 Nov 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4230bbb0-ca77-81f2-9e49-d3294c78b730/4230bbb0-ca77-81f2-9e49-d3294c78b730.mp3" length="7722240" type="audio/mpeg"/>
       <itunes:duration>492</itunes:duration>
-    </item>
-    <item>
-      <title>Every - Readers Don't Trust AI Writing</title>
-      <guid isPermaLink="false">notion-4220bbb0-ca77-810c-925e-df89e0c2c62c</guid>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4220bbb0-ca77-810c-925e-df89e0c2c62c/4220bbb0-ca77-810c-925e-df89e0c2c62c.mp3" length="7181184" type="audio/mpeg"/>
-      <itunes:duration>449</itunes:duration>
     </item>
   </channel>
 </rss>
