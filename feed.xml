@@ -33,6 +33,13 @@
       <itunes:duration>432</itunes:duration>
     </item>
     <item>
+      <title>Chris Williamson - Red Rising: An Excessive Deep Dive With The Author - Pierce Brown</title>
+      <guid isPermaLink="false">notion-42f0bbb0-ca77-8137-87ba-e1b90aa5bf73</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42f0bbb0-ca77-8137-87ba-e1b90aa5bf73/42f0bbb0-ca77-8137-87ba-e1b90aa5bf73.mp3" length="5960064" type="audio/mpeg"/>
+      <itunes:duration>361</itunes:duration>
+    </item>
+    <item>
       <title>William Dalrymple on the East India Company and Today's Tech Giants</title>
       <guid isPermaLink="false">notion-42e0bbb0-ca77-81f4-b14f-e0ba785ba888</guid>
       <pubDate>Sun, 06 Dec 2026 17:43:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Thu, 26 Nov 2026 11:01:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4240bbb0-ca77-81d2-a8b0-ef4a047f171d/4240bbb0-ca77-81d2-a8b0-ef4a047f171d.mp3" length="5380224" type="audio/mpeg"/>
       <itunes:duration>343</itunes:duration>
-    </item>
-    <item>
-      <title>Barbell Medicine Direct Line: Your Knee Hurts. Do You Need Surgery? (Knee Arthritis, Injections, and ACL Rehab)</title>
-      <guid isPermaLink="false">notion-4240bbb0-ca77-8172-a80c-eafdef1ace50</guid>
-      <pubDate>Thu, 26 Nov 2026 10:50:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4240bbb0-ca77-8172-a80c-eafdef1ace50/4240bbb0-ca77-8172-a80c-eafdef1ace50.mp3" length="4516224" type="audio/mpeg"/>
-      <itunes:duration>270</itunes:duration>
     </item>
   </channel>
 </rss>
