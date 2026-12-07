@@ -40,6 +40,13 @@
       <itunes:duration>361</itunes:duration>
     </item>
     <item>
+      <title>Every - Runway’s Bet on Live Video as Software</title>
+      <guid isPermaLink="false">notion-42f0bbb0-ca77-8190-a963-f6646043d769</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42f0bbb0-ca77-8190-a963-f6646043d769/42f0bbb0-ca77-8190-a963-f6646043d769.mp3" length="6956928" type="audio/mpeg"/>
+      <itunes:duration>431</itunes:duration>
+    </item>
+    <item>
       <title>William Dalrymple on the East India Company and Today's Tech Giants</title>
       <guid isPermaLink="false">notion-42e0bbb0-ca77-81f4-b14f-e0ba785ba888</guid>
       <pubDate>Sun, 06 Dec 2026 17:43:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4240bbb0-ca77-81d1-8a26-eaf7e7698536/4240bbb0-ca77-81d1-8a26-eaf7e7698536.mp3" length="3386880" type="audio/mpeg"/>
       <itunes:duration>237</itunes:duration>
-    </item>
-    <item>
-      <title>Cybersecurity Where You Are, Episode 215: Preserving Human Dignity in the Age of AI</title>
-      <guid isPermaLink="false">notion-4240bbb0-ca77-81d2-a8b0-ef4a047f171d</guid>
-      <pubDate>Thu, 26 Nov 2026 11:01:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4240bbb0-ca77-81d2-a8b0-ef4a047f171d/4240bbb0-ca77-81d2-a8b0-ef4a047f171d.mp3" length="5380224" type="audio/mpeg"/>
-      <itunes:duration>343</itunes:duration>
     </item>
   </channel>
 </rss>
