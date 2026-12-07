@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Peter Attia, MD - 418 ‒ Understanding arthritis: causes, diagnosis, current treatments, and emerging therapies</title>
+      <guid isPermaLink="false">notion-42f0bbb0-ca77-8155-a320-e7abd31f20a4</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42f0bbb0-ca77-8155-a320-e7abd31f20a4/42f0bbb0-ca77-8155-a320-e7abd31f20a4.mp3" length="8947584" type="audio/mpeg"/>
+      <itunes:duration>529</itunes:duration>
+    </item>
+    <item>
       <title>William Dalrymple on the East India Company and Today's Tech Giants</title>
       <guid isPermaLink="false">notion-42e0bbb0-ca77-81f4-b14f-e0ba785ba888</guid>
       <pubDate>Sun, 06 Dec 2026 17:43:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Wed, 25 Nov 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4230bbb0-ca77-8120-858e-c4376d45259c/4230bbb0-ca77-8120-858e-c4376d45259c.mp3" length="7850496" type="audio/mpeg"/>
       <itunes:duration>446</itunes:duration>
-    </item>
-    <item>
-      <title>Animal Spirits - The Stock Market Is Too Big to Fail | Animal Spirits 492</title>
-      <guid isPermaLink="false">notion-4230bbb0-ca77-81cc-8e43-f1b6c2b04c06</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4230bbb0-ca77-81cc-8e43-f1b6c2b04c06/4230bbb0-ca77-81cc-8e43-f1b6c2b04c06.mp3" length="7327872" type="audio/mpeg"/>
-      <itunes:duration>462</itunes:duration>
     </item>
   </channel>
 </rss>
