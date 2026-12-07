@@ -19,6 +19,13 @@
       <itunes:duration>529</itunes:duration>
     </item>
     <item>
+      <title>EconTalk - Roland Fryer’s Relentless Search for Truth 11/23/26</title>
+      <guid isPermaLink="false">notion-42f0bbb0-ca77-817d-82ca-c80ef50ad422</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42f0bbb0-ca77-817d-82ca-c80ef50ad422/42f0bbb0-ca77-817d-82ca-c80ef50ad422.mp3" length="6460800" type="audio/mpeg"/>
+      <itunes:duration>427</itunes:duration>
+    </item>
+    <item>
       <title>William Dalrymple on the East India Company and Today's Tech Giants</title>
       <guid isPermaLink="false">notion-42e0bbb0-ca77-81f4-b14f-e0ba785ba888</guid>
       <pubDate>Sun, 06 Dec 2026 17:43:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Wed, 25 Nov 2026 12:10:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4230bbb0-ca77-81d1-9eb4-dcdb6ec39dec/4230bbb0-ca77-81d1-9eb4-dcdb6ec39dec.mp3" length="4894080" type="audio/mpeg"/>
       <itunes:duration>308</itunes:duration>
-    </item>
-    <item>
-      <title>Security Now - ARTEX - Agentic AI-Driven Cyberattacks Are Happening at Scale</title>
-      <guid isPermaLink="false">notion-4230bbb0-ca77-8120-858e-c4376d45259c</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4230bbb0-ca77-8120-858e-c4376d45259c/4230bbb0-ca77-8120-858e-c4376d45259c.mp3" length="7850496" type="audio/mpeg"/>
-      <itunes:duration>446</itunes:duration>
     </item>
   </channel>
 </rss>
