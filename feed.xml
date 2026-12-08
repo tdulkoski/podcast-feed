@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Meb Faber's Year-End Outlook: Buffett's Legacy and 2027</title>
+      <guid isPermaLink="false">notion-4300bbb0-ca77-8164-8bb9-c3a1996cad79</guid>
+      <pubDate>Tue, 08 Dec 2026 11:09:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4300bbb0-ca77-8164-8bb9-c3a1996cad79/4300bbb0-ca77-8164-8bb9-c3a1996cad79.mp3" length="5468160" type="audio/mpeg"/>
+      <itunes:duration>333</itunes:duration>
+    </item>
+    <item>
       <title>After the Builders: Palmer Luckey, Alex Karp, and the Rise of Defense Tech</title>
       <guid isPermaLink="false">notion-4300bbb0-ca77-8189-a6cc-c12a18e26c21</guid>
       <pubDate>Tue, 08 Dec 2026 00:40:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Thu, 26 Nov 2026 12:36:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4240bbb0-ca77-81c3-b1c8-f015ab60dc5a/4240bbb0-ca77-81c3-b1c8-f015ab60dc5a.mp3" length="3418752" type="audio/mpeg"/>
       <itunes:duration>229</itunes:duration>
-    </item>
-    <item>
-      <title>Windows Weekly - Is There a Worse Color Than Red - PowerShell 7 Coming to Windows 11</title>
-      <guid isPermaLink="false">notion-4240bbb0-ca77-8142-81dc-ff3ca5d71af9</guid>
-      <pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4240bbb0-ca77-8142-81dc-ff3ca5d71af9/4240bbb0-ca77-8142-81dc-ff3ca5d71af9.mp3" length="6526080" type="audio/mpeg"/>
-      <itunes:duration>395</itunes:duration>
     </item>
   </channel>
 </rss>
