@@ -26,6 +26,13 @@
       <itunes:duration>498</itunes:duration>
     </item>
     <item>
+      <title>The AI Daily Brief - Anthropic Just Solved All Math</title>
+      <guid isPermaLink="false">notion-4300bbb0-ca77-815d-8c2d-c9de71de3983</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4300bbb0-ca77-815d-8c2d-c9de71de3983/4300bbb0-ca77-815d-8c2d-c9de71de3983.mp3" length="6792960" type="audio/mpeg"/>
+      <itunes:duration>400</itunes:duration>
+    </item>
+    <item>
       <title>Meb Faber's Year-End Outlook: Buffett's Legacy and 2027</title>
       <guid isPermaLink="false">notion-4300bbb0-ca77-8164-8bb9-c3a1996cad79</guid>
       <pubDate>Tue, 08 Dec 2026 11:09:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4250bbb0-ca77-8194-aa85-e18dfb9bfd3c/4250bbb0-ca77-8194-aa85-e18dfb9bfd3c.mp3" length="7507200" type="audio/mpeg"/>
       <itunes:duration>447</itunes:duration>
-    </item>
-    <item>
-      <title>The AI Daily Brief - AI is Too Big to Fail</title>
-      <guid isPermaLink="false">notion-4250bbb0-ca77-8173-949d-e5247ea28bac</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4250bbb0-ca77-8173-949d-e5247ea28bac/4250bbb0-ca77-8173-949d-e5247ea28bac.mp3" length="8225280" type="audio/mpeg"/>
-      <itunes:duration>490</itunes:duration>
     </item>
   </channel>
 </rss>
