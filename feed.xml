@@ -12,6 +12,20 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>After the Builders: Palmer Luckey, Alex Karp, and the Rise of Defense Tech</title>
+      <guid isPermaLink="false">notion-4300bbb0-ca77-8189-a6cc-c12a18e26c21</guid>
+      <pubDate>Tue, 08 Dec 2026 00:40:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4300bbb0-ca77-8189-a6cc-c12a18e26c21/4300bbb0-ca77-8189-a6cc-c12a18e26c21.mp3" length="6045312" type="audio/mpeg"/>
+      <itunes:duration>376</itunes:duration>
+    </item>
+    <item>
+      <title>Bruce Friedrich on the Future of Meat (EconTalk with Russ Roberts)</title>
+      <guid isPermaLink="false">notion-4300bbb0-ca77-8152-baf4-cdbceee55c45</guid>
+      <pubDate>Tue, 08 Dec 2026 00:33:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4300bbb0-ca77-8152-baf4-cdbceee55c45/4300bbb0-ca77-8152-baf4-cdbceee55c45.mp3" length="6519168" type="audio/mpeg"/>
+      <itunes:duration>385</itunes:duration>
+    </item>
+    <item>
       <title>Peter Attia, MD - 418 ‒ Understanding arthritis: causes, diagnosis, current treatments, and emerging therapies</title>
       <guid isPermaLink="false">notion-42f0bbb0-ca77-8155-a320-e7abd31f20a4</guid>
       <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
@@ -45,6 +59,13 @@
       <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42f0bbb0-ca77-8190-a963-f6646043d769/42f0bbb0-ca77-8190-a963-f6646043d769.mp3" length="6956928" type="audio/mpeg"/>
       <itunes:duration>431</itunes:duration>
+    </item>
+    <item>
+      <title>The AI Daily Brief - New AI Cryptography Threat Incites an Old Cryptography Battle</title>
+      <guid isPermaLink="false">notion-42f0bbb0-ca77-8168-80f8-d3df066532f9</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42f0bbb0-ca77-8168-80f8-d3df066532f9/42f0bbb0-ca77-8168-80f8-d3df066532f9.mp3" length="7935744" type="audio/mpeg"/>
+      <itunes:duration>471</itunes:duration>
     </item>
     <item>
       <title>William Dalrymple on the East India Company and Today's Tech Giants</title>
@@ -339,27 +360,6 @@
       <pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4240bbb0-ca77-8142-81dc-ff3ca5d71af9/4240bbb0-ca77-8142-81dc-ff3ca5d71af9.mp3" length="6526080" type="audio/mpeg"/>
       <itunes:duration>395</itunes:duration>
-    </item>
-    <item>
-      <title>Intelligent Machines Podcast - We Hardly Missed You - Jensen Huang’s Return, Anthropic’s IPO, and the Vatican’s AI</title>
-      <guid isPermaLink="false">notion-4240bbb0-ca77-8107-b2c0-e008b9940087</guid>
-      <pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4240bbb0-ca77-8107-b2c0-e008b9940087/4240bbb0-ca77-8107-b2c0-e008b9940087.mp3" length="6498816" type="audio/mpeg"/>
-      <itunes:duration>395</itunes:duration>
-    </item>
-    <item>
-      <title>Chris Williamson - Q&amp;A: Age Gaps, Sexual Frustration &amp; Performance Anxiety</title>
-      <guid isPermaLink="false">notion-4240bbb0-ca77-8115-8e94-f65f1bbeb99f</guid>
-      <pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4240bbb0-ca77-8115-8e94-f65f1bbeb99f/4240bbb0-ca77-8115-8e94-f65f1bbeb99f.mp3" length="6081792" type="audio/mpeg"/>
-      <itunes:duration>377</itunes:duration>
-    </item>
-    <item>
-      <title>Real Python - Why Your LLM Forgets: Build an Agent Harness in Python</title>
-      <guid isPermaLink="false">notion-4240bbb0-ca77-81d1-8a26-eaf7e7698536</guid>
-      <pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4240bbb0-ca77-81d1-8a26-eaf7e7698536/4240bbb0-ca77-81d1-8a26-eaf7e7698536.mp3" length="3386880" type="audio/mpeg"/>
-      <itunes:duration>237</itunes:duration>
     </item>
   </channel>
 </rss>
