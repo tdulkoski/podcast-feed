@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Security Now - P-256: An Obituary - Elliptic Curve Exposed</title>
+      <guid isPermaLink="false">notion-4310bbb0-ca77-819f-b11e-d98598dd7af8</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4310bbb0-ca77-819f-b11e-d98598dd7af8/4310bbb0-ca77-819f-b11e-d98598dd7af8.mp3" length="7675776" type="audio/mpeg"/>
+      <itunes:duration>401</itunes:duration>
+    </item>
+    <item>
       <title>Health and Fitness Trends: Which Are Worth the Hype? (AOM Podcast with Brady Holmer)</title>
       <guid isPermaLink="false">notion-4300bbb0-ca77-8164-9f3c-f2e13e215d85</guid>
       <pubDate>Tue, 08 Dec 2026 16:59:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Fri, 27 Nov 2026 14:27:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4250bbb0-ca77-8167-8dd2-d5e5b6f9957e/4250bbb0-ca77-8167-8dd2-d5e5b6f9957e.mp3" length="5848320" type="audio/mpeg"/>
       <itunes:duration>362</itunes:duration>
-    </item>
-    <item>
-      <title>Real Python - Optimizing Python Performance &amp; Building a Django Static Site| Real Python Podcast #320</title>
-      <guid isPermaLink="false">notion-4250bbb0-ca77-8194-aa85-e18dfb9bfd3c</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4250bbb0-ca77-8194-aa85-e18dfb9bfd3c/4250bbb0-ca77-8194-aa85-e18dfb9bfd3c.mp3" length="7507200" type="audio/mpeg"/>
-      <itunes:duration>447</itunes:duration>
     </item>
   </channel>
 </rss>
