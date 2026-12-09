@@ -19,6 +19,13 @@
       <itunes:duration>401</itunes:duration>
     </item>
     <item>
+      <title>Every - Is AI Overvalued? A VC and a Hedge Fund CEO Weigh In</title>
+      <guid isPermaLink="false">notion-4310bbb0-ca77-81ec-a70f-c4868a4c1077</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4310bbb0-ca77-81ec-a70f-c4868a4c1077/4310bbb0-ca77-81ec-a70f-c4868a4c1077.mp3" length="7392768" type="audio/mpeg"/>
+      <itunes:duration>470</itunes:duration>
+    </item>
+    <item>
       <title>Health and Fitness Trends: Which Are Worth the Hype? (AOM Podcast with Brady Holmer)</title>
       <guid isPermaLink="false">notion-4300bbb0-ca77-8164-9f3c-f2e13e215d85</guid>
       <pubDate>Tue, 08 Dec 2026 16:59:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Sat, 28 Nov 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4260bbb0-ca77-8106-964e-f1dae2ec1fd7/4260bbb0-ca77-8106-964e-f1dae2ec1fd7.mp3" length="8275968" type="audio/mpeg"/>
       <itunes:duration>513</itunes:duration>
-    </item>
-    <item>
-      <title>Morgan Stanley's Andrew Slimmon on Following the Earnings, Not the Headlines</title>
-      <guid isPermaLink="false">notion-4250bbb0-ca77-8167-8dd2-d5e5b6f9957e</guid>
-      <pubDate>Fri, 27 Nov 2026 14:27:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4250bbb0-ca77-8167-8dd2-d5e5b6f9957e/4250bbb0-ca77-8167-8dd2-d5e5b6f9957e.mp3" length="5848320" type="audio/mpeg"/>
-      <itunes:duration>362</itunes:duration>
     </item>
   </channel>
 </rss>
