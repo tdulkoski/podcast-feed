@@ -33,6 +33,13 @@
       <itunes:duration>369</itunes:duration>
     </item>
     <item>
+      <title>Chris Williamson - Why Your 20s Should Suck (if you do them right) - Dr Meg Jay</title>
+      <guid isPermaLink="false">notion-4320bbb0-ca77-8111-ba86-c30735fc98b6</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4320bbb0-ca77-8111-ba86-c30735fc98b6/4320bbb0-ca77-8111-ba86-c30735fc98b6.mp3" length="6811776" type="audio/mpeg"/>
+      <itunes:duration>430</itunes:duration>
+    </item>
+    <item>
       <title>Ryan Holiday on Building the Courage to Do Anything</title>
       <guid isPermaLink="false">notion-4310bbb0-ca77-8126-81c4-e749050bfc5d</guid>
       <pubDate>Wed, 09 Dec 2026 23:42:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4280bbb0-ca77-81c6-af56-cde7a5ff64f9/4280bbb0-ca77-81c6-af56-cde7a5ff64f9.mp3" length="7656192" type="audio/mpeg"/>
       <itunes:duration>486</itunes:duration>
-    </item>
-    <item>
-      <title>The AI Daily Brief - AI Acceleration Controversies</title>
-      <guid isPermaLink="false">notion-4280bbb0-ca77-813b-aaed-e94cf34cd541</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4280bbb0-ca77-813b-aaed-e94cf34cd541/4280bbb0-ca77-813b-aaed-e94cf34cd541.mp3" length="6540288" type="audio/mpeg"/>
-      <itunes:duration>388</itunes:duration>
     </item>
   </channel>
 </rss>
