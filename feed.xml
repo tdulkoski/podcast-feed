@@ -12,6 +12,20 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Windows Weekly - The Monkey Punches YOU! - Arke Is the File Explorer Replacement of Your Dreams</title>
+      <guid isPermaLink="false">notion-4320bbb0-ca77-812e-963c-e8772c082bf7</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4320bbb0-ca77-812e-963c-e8772c082bf7/4320bbb0-ca77-812e-963c-e8772c082bf7.mp3" length="5631360" type="audio/mpeg"/>
+      <itunes:duration>322</itunes:duration>
+    </item>
+    <item>
+      <title>Intelligent Machines Podcast - Toobin' It - Meta Glasses in the Wild</title>
+      <guid isPermaLink="false">notion-4320bbb0-ca77-8146-8783-e423f3522d68</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4320bbb0-ca77-8146-8783-e423f3522d68/4320bbb0-ca77-8146-8783-e423f3522d68.mp3" length="6569472" type="audio/mpeg"/>
+      <itunes:duration>403</itunes:duration>
+    </item>
+    <item>
       <title>Ryan Holiday on Building the Courage to Do Anything</title>
       <guid isPermaLink="false">notion-4310bbb0-ca77-8126-81c4-e749050bfc5d</guid>
       <pubDate>Wed, 09 Dec 2026 23:42:00 +0000</pubDate>
@@ -346,20 +360,6 @@
       <pubDate>Mon, 30 Nov 2026 01:38:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4280bbb0-ca77-8154-9677-f93351f110fa/4280bbb0-ca77-8154-9677-f93351f110fa.mp3" length="5154432" type="audio/mpeg"/>
       <itunes:duration>286</itunes:duration>
-    </item>
-    <item>
-      <title>Whose Game Are You Playing? T. Nguyen on Games, Metrics and Value Capture</title>
-      <guid isPermaLink="false">notion-4270bbb0-ca77-8180-9ad5-f8933f921b6a</guid>
-      <pubDate>Sun, 29 Nov 2026 13:07:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4270bbb0-ca77-8180-9ad5-f8933f921b6a/4270bbb0-ca77-8180-9ad5-f8933f921b6a.mp3" length="5784192" type="audio/mpeg"/>
-      <itunes:duration>380</itunes:duration>
-    </item>
-    <item>
-      <title>The AI Daily Brief - How People Are Using AI to Build Personal Software</title>
-      <guid isPermaLink="false">notion-4270bbb0-ca77-81bf-86c1-e27357f804f1</guid>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4270bbb0-ca77-81bf-86c1-e27357f804f1/4270bbb0-ca77-81bf-86c1-e27357f804f1.mp3" length="6392448" type="audio/mpeg"/>
-      <itunes:duration>393</itunes:duration>
     </item>
   </channel>
 </rss>
