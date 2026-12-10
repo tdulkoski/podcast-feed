@@ -26,6 +26,13 @@
       <itunes:duration>403</itunes:duration>
     </item>
     <item>
+      <title>Every - How to Future-Proof Your Career in the Age of AI</title>
+      <guid isPermaLink="false">notion-4320bbb0-ca77-8104-8cdc-cd4e69407e2e</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4320bbb0-ca77-8104-8cdc-cd4e69407e2e/4320bbb0-ca77-8104-8cdc-cd4e69407e2e.mp3" length="6216576" type="audio/mpeg"/>
+      <itunes:duration>369</itunes:duration>
+    </item>
+    <item>
       <title>Ryan Holiday on Building the Courage to Do Anything</title>
       <guid isPermaLink="false">notion-4310bbb0-ca77-8126-81c4-e749050bfc5d</guid>
       <pubDate>Wed, 09 Dec 2026 23:42:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4280bbb0-ca77-813b-aaed-e94cf34cd541/4280bbb0-ca77-813b-aaed-e94cf34cd541.mp3" length="6540288" type="audio/mpeg"/>
       <itunes:duration>388</itunes:duration>
-    </item>
-    <item>
-      <title>The Science Behind Going Sub-2 in the Marathon (and Five Other Performance Topics)</title>
-      <guid isPermaLink="false">notion-4280bbb0-ca77-8154-9677-f93351f110fa</guid>
-      <pubDate>Mon, 30 Nov 2026 01:38:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4280bbb0-ca77-8154-9677-f93351f110fa/4280bbb0-ca77-8154-9677-f93351f110fa.mp3" length="5154432" type="audio/mpeg"/>
-      <itunes:duration>286</itunes:duration>
     </item>
   </channel>
 </rss>
