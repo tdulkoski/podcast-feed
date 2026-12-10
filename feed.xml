@@ -40,6 +40,13 @@
       <itunes:duration>430</itunes:duration>
     </item>
     <item>
+      <title>Real Python - Python Data Analysis: A James Bond Mission With pandas</title>
+      <guid isPermaLink="false">notion-4320bbb0-ca77-81d1-b4bb-dd771e1fe68d</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4320bbb0-ca77-81d1-b4bb-dd771e1fe68d/4320bbb0-ca77-81d1-b4bb-dd771e1fe68d.mp3" length="3836544" type="audio/mpeg"/>
+      <itunes:duration>234</itunes:duration>
+    </item>
+    <item>
       <title>Ryan Holiday on Building the Courage to Do Anything</title>
       <guid isPermaLink="false">notion-4310bbb0-ca77-8126-81c4-e749050bfc5d</guid>
       <pubDate>Wed, 09 Dec 2026 23:42:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4280bbb0-ca77-816f-a5b9-d72de968f34a/4280bbb0-ca77-816f-a5b9-d72de968f34a.mp3" length="5985408" type="audio/mpeg"/>
       <itunes:duration>384</itunes:duration>
-    </item>
-    <item>
-      <title>Chris Williamson - Self-Doubt, Irish Shame &amp; The Need To Be Liked – Mike Rice</title>
-      <guid isPermaLink="false">notion-4280bbb0-ca77-81c6-af56-cde7a5ff64f9</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4280bbb0-ca77-81c6-af56-cde7a5ff64f9/4280bbb0-ca77-81c6-af56-cde7a5ff64f9.mp3" length="7656192" type="audio/mpeg"/>
-      <itunes:duration>486</itunes:duration>
     </item>
   </channel>
 </rss>
