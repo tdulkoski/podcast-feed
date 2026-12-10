@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Ryan Holiday on Building the Courage to Do Anything</title>
+      <guid isPermaLink="false">notion-4310bbb0-ca77-8126-81c4-e749050bfc5d</guid>
+      <pubDate>Wed, 09 Dec 2026 23:42:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4310bbb0-ca77-8126-81c4-e749050bfc5d/4310bbb0-ca77-8126-81c4-e749050bfc5d.mp3" length="4367232" type="audio/mpeg"/>
+      <itunes:duration>286</itunes:duration>
+    </item>
+    <item>
       <title>Security Now - P-256: An Obituary - Elliptic Curve Exposed</title>
       <guid isPermaLink="false">notion-4310bbb0-ca77-819f-b11e-d98598dd7af8</guid>
       <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
@@ -24,6 +31,13 @@
       <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4310bbb0-ca77-81ec-a70f-c4868a4c1077/4310bbb0-ca77-81ec-a70f-c4868a4c1077.mp3" length="7392768" type="audio/mpeg"/>
       <itunes:duration>470</itunes:duration>
+    </item>
+    <item>
+      <title>The AI Daily Brief - The Nationalization of AI</title>
+      <guid isPermaLink="false">notion-4310bbb0-ca77-8163-b509-cc0d781c1925</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4310bbb0-ca77-8163-b509-cc0d781c1925/4310bbb0-ca77-8163-b509-cc0d781c1925.mp3" length="7597824" type="audio/mpeg"/>
+      <itunes:duration>445</itunes:duration>
     </item>
     <item>
       <title>Health and Fitness Trends: Which Are Worth the Hype? (AOM Podcast with Brady Holmer)</title>
@@ -346,20 +360,6 @@
       <pubDate>Sun, 29 Nov 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4270bbb0-ca77-81bf-86c1-e27357f804f1/4270bbb0-ca77-81bf-86c1-e27357f804f1.mp3" length="6392448" type="audio/mpeg"/>
       <itunes:duration>393</itunes:duration>
-    </item>
-    <item>
-      <title>How Do You Rebuild a Life You Burned Down? A.J. Daulerio</title>
-      <guid isPermaLink="false">notion-4260bbb0-ca77-811f-a682-f0d1a8486f3b</guid>
-      <pubDate>Sat, 28 Nov 2026 21:21:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4260bbb0-ca77-811f-a682-f0d1a8486f3b/4260bbb0-ca77-811f-a682-f0d1a8486f3b.mp3" length="4529280" type="audio/mpeg"/>
-      <itunes:duration>321</itunes:duration>
-    </item>
-    <item>
-      <title>Chris Williamson - Jensen Huang Returns, GTA VI &amp; Hailey Bieber’s Rhode Rage - Rabbit Hole #7</title>
-      <guid isPermaLink="false">notion-4260bbb0-ca77-8106-964e-f1dae2ec1fd7</guid>
-      <pubDate>Sat, 28 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4260bbb0-ca77-8106-964e-f1dae2ec1fd7/4260bbb0-ca77-8106-964e-f1dae2ec1fd7.mp3" length="8275968" type="audio/mpeg"/>
-      <itunes:duration>513</itunes:duration>
     </item>
   </channel>
 </rss>
