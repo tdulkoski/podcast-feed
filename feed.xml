@@ -19,6 +19,20 @@
       <itunes:duration>321</itunes:duration>
     </item>
     <item>
+      <title>Every - GPT 6.3 Astra Is Good. That’s Still Not Enough.</title>
+      <guid isPermaLink="false">notion-4330bbb0-ca77-81f2-9b70-e400cb150b87</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4330bbb0-ca77-81f2-9b70-e400cb150b87/4330bbb0-ca77-81f2-9b70-e400cb150b87.mp3" length="5114496" type="audio/mpeg"/>
+      <itunes:duration>321</itunes:duration>
+    </item>
+    <item>
+      <title>Real Python - Setting Up Python Projects for Agentic Coding and Refactoring | Real Python Podcast #322</title>
+      <guid isPermaLink="false">notion-4330bbb0-ca77-8124-a882-d86714626802</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4330bbb0-ca77-8124-a882-d86714626802/4330bbb0-ca77-8124-a882-d86714626802.mp3" length="6855936" type="audio/mpeg"/>
+      <itunes:duration>392</itunes:duration>
+    </item>
+    <item>
       <title>Windows Weekly - The Monkey Punches YOU! - Arke Is the File Explorer Replacement of Your Dreams</title>
       <guid isPermaLink="false">notion-4320bbb0-ca77-812e-963c-e8772c082bf7</guid>
       <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
@@ -346,20 +360,6 @@
       <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4290bbb0-ca77-81ae-ada9-d85f5609a539/4290bbb0-ca77-81ae-ada9-d85f5609a539.mp3" length="6975744" type="audio/mpeg"/>
       <itunes:duration>453</itunes:duration>
-    </item>
-    <item>
-      <title>Every - How to Get Your Team to Use AI</title>
-      <guid isPermaLink="false">notion-4290bbb0-ca77-810a-8229-fe444ad4581c</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4290bbb0-ca77-810a-8229-fe444ad4581c/4290bbb0-ca77-810a-8229-fe444ad4581c.mp3" length="1857408" type="audio/mpeg"/>
-      <itunes:duration>120</itunes:duration>
-    </item>
-    <item>
-      <title>The AI Daily Brief - People Must Remain in Control of the Future</title>
-      <guid isPermaLink="false">notion-4290bbb0-ca77-812b-acbb-e1b287913579</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4290bbb0-ca77-812b-acbb-e1b287913579/4290bbb0-ca77-812b-acbb-e1b287913579.mp3" length="7951104" type="audio/mpeg"/>
-      <itunes:duration>464</itunes:duration>
     </item>
   </channel>
 </rss>
