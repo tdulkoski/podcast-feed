@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Stu Phillips and Derek Van Every on Muscle Growth Myths and Misconceptions</title>
+      <guid isPermaLink="false">notion-4330bbb0-ca77-817d-a5d2-d64db0c814f8</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4330bbb0-ca77-817d-a5d2-d64db0c814f8/4330bbb0-ca77-817d-a5d2-d64db0c814f8.mp3" length="5317248" type="audio/mpeg"/>
+      <itunes:duration>321</itunes:duration>
+    </item>
+    <item>
       <title>Windows Weekly - The Monkey Punches YOU! - Arke Is the File Explorer Replacement of Your Dreams</title>
       <guid isPermaLink="false">notion-4320bbb0-ca77-812e-963c-e8772c082bf7</guid>
       <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4290bbb0-ca77-812b-acbb-e1b287913579/4290bbb0-ca77-812b-acbb-e1b287913579.mp3" length="7951104" type="audio/mpeg"/>
       <itunes:duration>464</itunes:duration>
-    </item>
-    <item>
-      <title>Peter Attia, MD - 417 ‒ AI in healthcare: the potential to transform patient care and drug discovery, &amp; much more</title>
-      <guid isPermaLink="false">notion-4280bbb0-ca77-8105-9f3a-ddc56cd90fa3</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4280bbb0-ca77-8105-9f3a-ddc56cd90fa3/4280bbb0-ca77-8105-9f3a-ddc56cd90fa3.mp3" length="9689472" type="audio/mpeg"/>
-      <itunes:duration>570</itunes:duration>
     </item>
   </channel>
 </rss>
