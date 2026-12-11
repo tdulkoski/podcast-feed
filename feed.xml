@@ -47,6 +47,13 @@
       <itunes:duration>234</itunes:duration>
     </item>
     <item>
+      <title>The AI Daily Brief - What I Got Right and Wrong About AI This Year</title>
+      <guid isPermaLink="false">notion-4320bbb0-ca77-814c-95d8-d12578046ca8</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4320bbb0-ca77-814c-95d8-d12578046ca8/4320bbb0-ca77-814c-95d8-d12578046ca8.mp3" length="6331776" type="audio/mpeg"/>
+      <itunes:duration>356</itunes:duration>
+    </item>
+    <item>
       <title>Ryan Holiday on Building the Courage to Do Anything</title>
       <guid isPermaLink="false">notion-4310bbb0-ca77-8126-81c4-e749050bfc5d</guid>
       <pubDate>Wed, 09 Dec 2026 23:42:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4280bbb0-ca77-8105-9f3a-ddc56cd90fa3/4280bbb0-ca77-8105-9f3a-ddc56cd90fa3.mp3" length="9689472" type="audio/mpeg"/>
       <itunes:duration>570</itunes:duration>
-    </item>
-    <item>
-      <title>Huberman Lab - Male and Female Differences in Memory | Dr. Larry Cahill</title>
-      <guid isPermaLink="false">notion-4280bbb0-ca77-816f-a5b9-d72de968f34a</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4280bbb0-ca77-816f-a5b9-d72de968f34a/4280bbb0-ca77-816f-a5b9-d72de968f34a.mp3" length="5985408" type="audio/mpeg"/>
-      <itunes:duration>384</itunes:duration>
     </item>
   </channel>
 </rss>
