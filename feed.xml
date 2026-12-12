@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Is a Chatbot as Good as a Therapist? Nick Jacobson on Therabot and Mental Health Care</title>
+      <guid isPermaLink="false">notion-4340bbb0-ca77-8157-adb2-cc811ffd5349</guid>
+      <pubDate>Sat, 12 Dec 2026 12:31:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4340bbb0-ca77-8157-adb2-cc811ffd5349/4340bbb0-ca77-8157-adb2-cc811ffd5349.mp3" length="4680576" type="audio/mpeg"/>
+      <itunes:duration>271</itunes:duration>
+    </item>
+    <item>
       <title>Stu Phillips and Derek Van Every on Muscle Growth Myths and Misconceptions</title>
       <guid isPermaLink="false">notion-4330bbb0-ca77-817d-a5d2-d64db0c814f8</guid>
       <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Wed, 02 Dec 2026 10:36:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42a0bbb0-ca77-8138-8c0b-d0c1936a2893/42a0bbb0-ca77-8138-8c0b-d0c1936a2893.mp3" length="4550400" type="audio/mpeg"/>
       <itunes:duration>313</itunes:duration>
-    </item>
-    <item>
-      <title>Every - The Case for a $1B One-person Company</title>
-      <guid isPermaLink="false">notion-4290bbb0-ca77-81be-bff6-f72dbb971ec2</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4290bbb0-ca77-81be-bff6-f72dbb971ec2/4290bbb0-ca77-81be-bff6-f72dbb971ec2.mp3" length="7764864" type="audio/mpeg"/>
-      <itunes:duration>494</itunes:duration>
     </item>
   </channel>
 </rss>
