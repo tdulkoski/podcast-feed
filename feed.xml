@@ -33,6 +33,13 @@
       <itunes:duration>392</itunes:duration>
     </item>
     <item>
+      <title>The AI Daily Brief - AI Pause Policy</title>
+      <guid isPermaLink="false">notion-4330bbb0-ca77-81d8-a11d-f4ebf8b5cfed</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4330bbb0-ca77-81d8-a11d-f4ebf8b5cfed/4330bbb0-ca77-81d8-a11d-f4ebf8b5cfed.mp3" length="5612544" type="audio/mpeg"/>
+      <itunes:duration>329</itunes:duration>
+    </item>
+    <item>
       <title>Windows Weekly - The Monkey Punches YOU! - Arke Is the File Explorer Replacement of Your Dreams</title>
       <guid isPermaLink="false">notion-4320bbb0-ca77-812e-963c-e8772c082bf7</guid>
       <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4290bbb0-ca77-81be-bff6-f72dbb971ec2/4290bbb0-ca77-81be-bff6-f72dbb971ec2.mp3" length="7764864" type="audio/mpeg"/>
       <itunes:duration>494</itunes:duration>
-    </item>
-    <item>
-      <title>Every - Inside The School That Teaches Teenagers to Be Entrepreneurs</title>
-      <guid isPermaLink="false">notion-4290bbb0-ca77-81ae-ada9-d85f5609a539</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4290bbb0-ca77-81ae-ada9-d85f5609a539/4290bbb0-ca77-81ae-ada9-d85f5609a539.mp3" length="6975744" type="audio/mpeg"/>
-      <itunes:duration>453</itunes:duration>
     </item>
   </channel>
 </rss>
