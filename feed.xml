@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Why Aerobic Efficiency Matters More Than VO2 Max: Brian MacKenzie on Breathing and Training</title>
+      <guid isPermaLink="false">notion-4350bbb0-ca77-81d8-a6f8-d6dd2e1c3b30</guid>
+      <pubDate>Sun, 13 Dec 2026 01:32:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4350bbb0-ca77-81d8-a6f8-d6dd2e1c3b30/4350bbb0-ca77-81d8-a6f8-d6dd2e1c3b30.mp3" length="5632128" type="audio/mpeg"/>
+      <itunes:duration>332</itunes:duration>
+    </item>
+    <item>
       <title>Edward Siedle on Public Pension Fees, Secrecy, and Using AI to Investigate</title>
       <guid isPermaLink="false">notion-4340bbb0-ca77-814c-b324-f42ce9fa53ff</guid>
       <pubDate>Sat, 12 Dec 2026 18:06:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42a0bbb0-ca77-81f5-8700-f3d41f903835/42a0bbb0-ca77-81f5-8700-f3d41f903835.mp3" length="5452800" type="audio/mpeg"/>
       <itunes:duration>364</itunes:duration>
-    </item>
-    <item>
-      <title>Animal Spirits - The Economy Is Booming | Animal Spirits 493</title>
-      <guid isPermaLink="false">notion-42a0bbb0-ca77-811c-8fe1-c100135b038a</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42a0bbb0-ca77-811c-8fe1-c100135b038a/42a0bbb0-ca77-811c-8fe1-c100135b038a.mp3" length="7121664" type="audio/mpeg"/>
-      <itunes:duration>456</itunes:duration>
     </item>
   </channel>
 </rss>
