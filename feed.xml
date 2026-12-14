@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Huberman Lab - Maximize Whole-Body Health &amp; Vigor with Science | Dr. Daniel Lieberman</title>
+      <guid isPermaLink="false">notion-4360bbb0-ca77-8178-95a4-ec676c4bc417</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4360bbb0-ca77-8178-95a4-ec676c4bc417/4360bbb0-ca77-8178-95a4-ec676c4bc417.mp3" length="7711488" type="audio/mpeg"/>
+      <itunes:duration>462</itunes:duration>
+    </item>
+    <item>
       <title>Why Aerobic Efficiency Matters More Than VO2 Max: Brian MacKenzie on Breathing and Training</title>
       <guid isPermaLink="false">notion-4350bbb0-ca77-81d8-a6f8-d6dd2e1c3b30</guid>
       <pubDate>Sun, 13 Dec 2026 01:32:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42a0bbb0-ca77-8140-b728-ea5485500f27/42a0bbb0-ca77-8140-b728-ea5485500f27.mp3" length="6341760" type="audio/mpeg"/>
       <itunes:duration>354</itunes:duration>
-    </item>
-    <item>
-      <title>Every - How OpenAI Decides What to Ship</title>
-      <guid isPermaLink="false">notion-42a0bbb0-ca77-81f5-8700-f3d41f903835</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42a0bbb0-ca77-81f5-8700-f3d41f903835/42a0bbb0-ca77-81f5-8700-f3d41f903835.mp3" length="5452800" type="audio/mpeg"/>
-      <itunes:duration>364</itunes:duration>
     </item>
   </channel>
 </rss>
