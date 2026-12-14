@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Tales of Pentest Pwnage, Part 94: Domain Admin Through NTLMRelayX Keep-Relaying</title>
+      <guid isPermaLink="false">notion-4360bbb0-ca77-8142-b3a9-eef872bf5b55</guid>
+      <pubDate>Mon, 14 Dec 2026 21:38:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4360bbb0-ca77-8142-b3a9-eef872bf5b55/4360bbb0-ca77-8142-b3a9-eef872bf5b55.mp3" length="4073472" type="audio/mpeg"/>
+      <itunes:duration>253</itunes:duration>
+    </item>
+    <item>
       <title>Huberman Lab - Maximize Whole-Body Health &amp; Vigor with Science | Dr. Daniel Lieberman</title>
       <guid isPermaLink="false">notion-4360bbb0-ca77-8178-95a4-ec676c4bc417</guid>
       <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42b0bbb0-ca77-8190-af41-dc627f65c5ee/42b0bbb0-ca77-8190-af41-dc627f65c5ee.mp3" length="6489216" type="audio/mpeg"/>
       <itunes:duration>386</itunes:duration>
-    </item>
-    <item>
-      <title>Episode 216: VulnOps, A Call to Automated Remediation</title>
-      <guid isPermaLink="false">notion-42a0bbb0-ca77-8167-8668-dc2048ab6c9d</guid>
-      <pubDate>Wed, 02 Dec 2026 12:23:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42a0bbb0-ca77-8167-8668-dc2048ab6c9d/42a0bbb0-ca77-8167-8668-dc2048ab6c9d.mp3" length="3558528" type="audio/mpeg"/>
-      <itunes:duration>210</itunes:duration>
     </item>
   </channel>
 </rss>
