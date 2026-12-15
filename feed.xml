@@ -33,6 +33,13 @@
       <itunes:duration>405</itunes:duration>
     </item>
     <item>
+      <title>Every - The Browser Company Built an App to Help You Think</title>
+      <guid isPermaLink="false">notion-4370bbb0-ca77-8102-8aed-c18b3d0472d3</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4370bbb0-ca77-8102-8aed-c18b3d0472d3/4370bbb0-ca77-8102-8aed-c18b3d0472d3.mp3" length="5552256" type="audio/mpeg"/>
+      <itunes:duration>380</itunes:duration>
+    </item>
+    <item>
       <title>Desire, AI, and the Future of Work with Adam Mastroianni (EconTalk, November 18, 2026)</title>
       <guid isPermaLink="false">notion-4370bbb0-ca77-81d0-8d00-e4a9dc105ba8</guid>
       <pubDate>Tue, 15 Dec 2026 00:44:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42c0bbb0-ca77-8135-bceb-d5a2e256ec0e/42c0bbb0-ca77-8135-bceb-d5a2e256ec0e.mp3" length="7657344" type="audio/mpeg"/>
       <itunes:duration>516</itunes:duration>
-    </item>
-    <item>
-      <title>The AI Daily Brief - AI Cryptography Threat</title>
-      <guid isPermaLink="false">notion-42c0bbb0-ca77-81fc-8058-f350ef0fa4ea</guid>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42c0bbb0-ca77-81fc-8058-f350ef0fa4ea/42c0bbb0-ca77-81fc-8058-f350ef0fa4ea.mp3" length="7442688" type="audio/mpeg"/>
-      <itunes:duration>435</itunes:duration>
     </item>
   </channel>
 </rss>
