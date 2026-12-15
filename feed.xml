@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Every - OpenAI’s Skydive Is So Fast We Asked It to Slow Down</title>
+      <guid isPermaLink="false">notion-4370bbb0-ca77-81cd-b846-f0987a3ced04</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4370bbb0-ca77-81cd-b846-f0987a3ced04/4370bbb0-ca77-81cd-b846-f0987a3ced04.mp3" length="4378368" type="audio/mpeg"/>
+      <itunes:duration>314</itunes:duration>
+    </item>
+    <item>
       <title>Desire, AI, and the Future of Work with Adam Mastroianni (EconTalk, November 18, 2026)</title>
       <guid isPermaLink="false">notion-4370bbb0-ca77-81d0-8d00-e4a9dc105ba8</guid>
       <pubDate>Tue, 15 Dec 2026 00:44:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42b0bbb0-ca77-8104-853b-cb9ea4eba7d9/42b0bbb0-ca77-8104-853b-cb9ea4eba7d9.mp3" length="7055232" type="audio/mpeg"/>
       <itunes:duration>416</itunes:duration>
-    </item>
-    <item>
-      <title>Every - How to Run a Conference With Notion and Agents</title>
-      <guid isPermaLink="false">notion-42b0bbb0-ca77-81a6-b687-e9bcaedb812a</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42b0bbb0-ca77-81a6-b687-e9bcaedb812a/42b0bbb0-ca77-81a6-b687-e9bcaedb812a.mp3" length="6107904" type="audio/mpeg"/>
-      <itunes:duration>394</itunes:duration>
     </item>
   </channel>
 </rss>
