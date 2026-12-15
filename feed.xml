@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Desire, AI, and the Future of Work with Adam Mastroianni (EconTalk, November 18, 2026)</title>
+      <guid isPermaLink="false">notion-4370bbb0-ca77-81d0-8d00-e4a9dc105ba8</guid>
+      <pubDate>Tue, 15 Dec 2026 00:44:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4370bbb0-ca77-81d0-8d00-e4a9dc105ba8/4370bbb0-ca77-81d0-8d00-e4a9dc105ba8.mp3" length="5059968" type="audio/mpeg"/>
+      <itunes:duration>315</itunes:duration>
+    </item>
+    <item>
       <title>Tales of Pentest Pwnage, Part 94: Domain Admin Through NTLMRelayX Keep-Relaying</title>
       <guid isPermaLink="false">notion-4360bbb0-ca77-8142-b3a9-eef872bf5b55</guid>
       <pubDate>Mon, 14 Dec 2026 21:38:00 +0000</pubDate>
@@ -31,6 +38,20 @@
       <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4360bbb0-ca77-810e-9892-fcf40a5ff6a9/4360bbb0-ca77-810e-9892-fcf40a5ff6a9.mp3" length="6883968" type="audio/mpeg"/>
       <itunes:duration>409</itunes:duration>
+    </item>
+    <item>
+      <title>The AI Daily Brief - How OpenAI Astra 6.3 Changes AI Building</title>
+      <guid isPermaLink="false">notion-4360bbb0-ca77-818a-9d89-ee4558f53d54</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4360bbb0-ca77-818a-9d89-ee4558f53d54/4360bbb0-ca77-818a-9d89-ee4558f53d54.mp3" length="7116672" type="audio/mpeg"/>
+      <itunes:duration>440</itunes:duration>
+    </item>
+    <item>
+      <title>The AI Daily Brief - Why AI is Leaving Some Behind And How to Fix It</title>
+      <guid isPermaLink="false">notion-4360bbb0-ca77-819b-a55a-efaef999b545</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4360bbb0-ca77-819b-a55a-efaef999b545/4360bbb0-ca77-819b-a55a-efaef999b545.mp3" length="7688448" type="audio/mpeg"/>
+      <itunes:duration>473</itunes:duration>
     </item>
     <item>
       <title>Why Aerobic Efficiency Matters More Than VO2 Max: Brian MacKenzie on Breathing and Training</title>
@@ -339,27 +360,6 @@
       <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42b0bbb0-ca77-81a6-b687-e9bcaedb812a/42b0bbb0-ca77-81a6-b687-e9bcaedb812a.mp3" length="6107904" type="audio/mpeg"/>
       <itunes:duration>394</itunes:duration>
-    </item>
-    <item>
-      <title>Real Python - Altair vs Matplotlib: Declarative Charts in Python</title>
-      <guid isPermaLink="false">notion-42b0bbb0-ca77-818f-b92f-ec4aae29930a</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42b0bbb0-ca77-818f-b92f-ec4aae29930a/42b0bbb0-ca77-818f-b92f-ec4aae29930a.mp3" length="4620672" type="audio/mpeg"/>
-      <itunes:duration>276</itunes:duration>
-    </item>
-    <item>
-      <title>Animal Spirits - Remembering Warren Buffett | Animal Spirits</title>
-      <guid isPermaLink="false">notion-42b0bbb0-ca77-8120-a66d-e6508f25a406</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42b0bbb0-ca77-8120-a66d-e6508f25a406/42b0bbb0-ca77-8120-a66d-e6508f25a406.mp3" length="7298304" type="audio/mpeg"/>
-      <itunes:duration>459</itunes:duration>
-    </item>
-    <item>
-      <title>The AI Daily Brief - Why OpenAI and Anthropic Must Release Their Secret Models</title>
-      <guid isPermaLink="false">notion-42b0bbb0-ca77-8190-af41-dc627f65c5ee</guid>
-      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42b0bbb0-ca77-8190-af41-dc627f65c5ee/42b0bbb0-ca77-8190-af41-dc627f65c5ee.mp3" length="6489216" type="audio/mpeg"/>
-      <itunes:duration>386</itunes:duration>
     </item>
   </channel>
 </rss>
