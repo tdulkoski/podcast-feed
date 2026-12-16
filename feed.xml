@@ -47,6 +47,13 @@
       <itunes:duration>154</itunes:duration>
     </item>
     <item>
+      <title>The AI Daily Brief - A Potentially Massive Shift in How We Use AI</title>
+      <guid isPermaLink="false">notion-4380bbb0-ca77-8123-8e86-d5832d0edec0</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4380bbb0-ca77-8123-8e86-d5832d0edec0/4380bbb0-ca77-8123-8e86-d5832d0edec0.mp3" length="7981824" type="audio/mpeg"/>
+      <itunes:duration>482</itunes:duration>
+    </item>
+    <item>
       <title>Desire, AI, and the Future of Work with Adam Mastroianni (EconTalk, November 18, 2026)</title>
       <guid isPermaLink="false">notion-4370bbb0-ca77-81d0-8d00-e4a9dc105ba8</guid>
       <pubDate>Tue, 15 Dec 2026 00:44:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42c0bbb0-ca77-8153-b541-e3866ea6e9bd/42c0bbb0-ca77-8153-b541-e3866ea6e9bd.mp3" length="7329792" type="audio/mpeg"/>
       <itunes:duration>470</itunes:duration>
-    </item>
-    <item>
-      <title>Real Python - Exploring Positron: Data Science Focused IDE | Real Python Podcast #321</title>
-      <guid isPermaLink="false">notion-42c0bbb0-ca77-8118-b531-c78211e62851</guid>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42c0bbb0-ca77-8118-b531-c78211e62851/42c0bbb0-ca77-8118-b531-c78211e62851.mp3" length="6736896" type="audio/mpeg"/>
-      <itunes:duration>420</itunes:duration>
     </item>
   </channel>
 </rss>
