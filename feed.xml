@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Trust but Verify in the Age of AI (CIS Podcast Episode 218, with Dr. Betsy Cooper)</title>
+      <guid isPermaLink="false">notion-4380bbb0-ca77-8169-825d-d51b43fcdf58</guid>
+      <pubDate>Wed, 16 Dec 2026 14:58:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4380bbb0-ca77-8169-825d-d51b43fcdf58/4380bbb0-ca77-8169-825d-d51b43fcdf58.mp3" length="5419392" type="audio/mpeg"/>
+      <itunes:duration>326</itunes:duration>
+    </item>
+    <item>
       <title>Security Now - Content Control via DNS - DNS Filtering Fiasco</title>
       <guid isPermaLink="false">notion-4380bbb0-ca77-8117-9466-d2da8518c3fe</guid>
       <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Sat, 05 Dec 2026 01:29:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42d0bbb0-ca77-8166-b33e-ed68ebea8e9f/42d0bbb0-ca77-8166-b33e-ed68ebea8e9f.mp3" length="5783040" type="audio/mpeg"/>
       <itunes:duration>347</itunes:duration>
-    </item>
-    <item>
-      <title>Windows Weekly - Covered in Oil and Glitter - Windows 27H2, New Xbox CLI, Nvidia’s Hot Seat</title>
-      <guid isPermaLink="false">notion-42c0bbb0-ca77-811a-8cd0-c034f508a1ae</guid>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42c0bbb0-ca77-811a-8cd0-c034f508a1ae/42c0bbb0-ca77-811a-8cd0-c034f508a1ae.mp3" length="6582912" type="audio/mpeg"/>
-      <itunes:duration>378</itunes:duration>
     </item>
   </channel>
 </rss>
