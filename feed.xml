@@ -26,6 +26,20 @@
       <itunes:duration>449</itunes:duration>
     </item>
     <item>
+      <title>Every - Jev’s Cofounder Doesn’t Hold Back on Modern AI</title>
+      <guid isPermaLink="false">notion-4380bbb0-ca77-8112-87bd-f073ceea7983</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4380bbb0-ca77-8112-87bd-f073ceea7983/4380bbb0-ca77-8112-87bd-f073ceea7983.mp3" length="5185536" type="audio/mpeg"/>
+      <itunes:duration>327</itunes:duration>
+    </item>
+    <item>
+      <title>Animal Spirits - The Fed Just Might Crash the Stock Market | Animal Spirits 495</title>
+      <guid isPermaLink="false">notion-4380bbb0-ca77-81f9-a2ce-cfaece97999b</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4380bbb0-ca77-81f9-a2ce-cfaece97999b/4380bbb0-ca77-81f9-a2ce-cfaece97999b.mp3" length="9541632" type="audio/mpeg"/>
+      <itunes:duration>576</itunes:duration>
+    </item>
+    <item>
       <title>Discover Your Reading Type and Build a Life-Changing Love of Books (AOM Podcast with Stephen Reese)</title>
       <guid isPermaLink="false">notion-4370bbb0-ca77-81ac-8cc4-d0b3527991e6</guid>
       <pubDate>Tue, 15 Dec 2026 12:55:00 +0000</pubDate>
@@ -236,6 +250,13 @@
       <itunes:duration>445</itunes:duration>
     </item>
     <item>
+      <title>Animal Spirits - Is Bitcoin Really Dead This Time? | Animal Spirits 494</title>
+      <guid isPermaLink="false">notion-4380bbb0-ca77-8171-bc17-eef0a805f260</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4380bbb0-ca77-8171-bc17-eef0a805f260/4380bbb0-ca77-8171-bc17-eef0a805f260.mp3" length="9505152" type="audio/mpeg"/>
+      <itunes:duration>616</itunes:duration>
+    </item>
+    <item>
       <title>Health and Fitness Trends: Which Are Worth the Hype? (AOM Podcast with Brady Holmer)</title>
       <guid isPermaLink="false">notion-4300bbb0-ca77-8164-9f3c-f2e13e215d85</guid>
       <pubDate>Tue, 08 Dec 2026 16:59:00 +0000</pubDate>
@@ -339,27 +360,6 @@
       <pubDate>Sat, 05 Dec 2026 22:52:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42d0bbb0-ca77-81d7-a6d3-f4c8098953c3/42d0bbb0-ca77-81d7-a6d3-f4c8098953c3.mp3" length="5552640" type="audio/mpeg"/>
       <itunes:duration>334</itunes:duration>
-    </item>
-    <item>
-      <title>Robert Greene on Charisma, Power, and the Fall of American Apparel</title>
-      <guid isPermaLink="false">notion-42d0bbb0-ca77-81be-a4f1-de73b85ee476</guid>
-      <pubDate>Sat, 05 Dec 2026 22:51:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42d0bbb0-ca77-81be-a4f1-de73b85ee476/42d0bbb0-ca77-81be-a4f1-de73b85ee476.mp3" length="2531712" type="audio/mpeg"/>
-      <itunes:duration>172</itunes:duration>
-    </item>
-    <item>
-      <title>Chris Williamson - Mould Poisoning: The Hidden Killer Destroying Your Health - Ariana Thacker</title>
-      <guid isPermaLink="false">notion-42d0bbb0-ca77-8118-9fef-fe95e8d7c181</guid>
-      <pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42d0bbb0-ca77-8118-9fef-fe95e8d7c181/42d0bbb0-ca77-8118-9fef-fe95e8d7c181.mp3" length="7317888" type="audio/mpeg"/>
-      <itunes:duration>420</itunes:duration>
-    </item>
-    <item>
-      <title>Meb Faber Show: Thomas Reiner on Dilution, Robotaxis, and Airline Loyalty</title>
-      <guid isPermaLink="false">notion-42d0bbb0-ca77-8166-b33e-ed68ebea8e9f</guid>
-      <pubDate>Sat, 05 Dec 2026 01:29:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42d0bbb0-ca77-8166-b33e-ed68ebea8e9f/42d0bbb0-ca77-8166-b33e-ed68ebea8e9f.mp3" length="5783040" type="audio/mpeg"/>
-      <itunes:duration>347</itunes:duration>
     </item>
   </channel>
 </rss>
