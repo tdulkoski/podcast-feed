@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Security Now - Content Control via DNS - DNS Filtering Fiasco</title>
+      <guid isPermaLink="false">notion-4380bbb0-ca77-8117-9466-d2da8518c3fe</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4380bbb0-ca77-8117-9466-d2da8518c3fe/4380bbb0-ca77-8117-9466-d2da8518c3fe.mp3" length="8499072" type="audio/mpeg"/>
+      <itunes:duration>449</itunes:duration>
+    </item>
+    <item>
       <title>Discover Your Reading Type and Build a Life-Changing Love of Books (AOM Podcast with Stephen Reese)</title>
       <guid isPermaLink="false">notion-4370bbb0-ca77-81ac-8cc4-d0b3527991e6</guid>
       <pubDate>Tue, 15 Dec 2026 12:55:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42c0bbb0-ca77-811a-8cd0-c034f508a1ae/42c0bbb0-ca77-811a-8cd0-c034f508a1ae.mp3" length="6582912" type="audio/mpeg"/>
       <itunes:duration>378</itunes:duration>
-    </item>
-    <item>
-      <title>Every - Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried</title>
-      <guid isPermaLink="false">notion-42c0bbb0-ca77-8153-b541-e3866ea6e9bd</guid>
-      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42c0bbb0-ca77-8153-b541-e3866ea6e9bd/42c0bbb0-ca77-8153-b541-e3866ea6e9bd.mp3" length="7329792" type="audio/mpeg"/>
-      <itunes:duration>470</itunes:duration>
     </item>
   </channel>
 </rss>
