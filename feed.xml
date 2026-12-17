@@ -19,6 +19,13 @@
       <itunes:duration>477</itunes:duration>
     </item>
     <item>
+      <title>Intelligent Machines Podcast - Silver Balls - Inside the Wild Art of Benchmarking Probabilistic Models</title>
+      <guid isPermaLink="false">notion-4390bbb0-ca77-81d6-8b06-c55e57fd3635</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4390bbb0-ca77-81d6-8b06-c55e57fd3635/4390bbb0-ca77-81d6-8b06-c55e57fd3635.mp3" length="7672704" type="audio/mpeg"/>
+      <itunes:duration>467</itunes:duration>
+    </item>
+    <item>
       <title>Trust but Verify in the Age of AI (CIS Podcast Episode 218, with Dr. Betsy Cooper)</title>
       <guid isPermaLink="false">notion-4380bbb0-ca77-8169-825d-d51b43fcdf58</guid>
       <pubDate>Wed, 16 Dec 2026 14:58:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42f0bbb0-ca77-8168-80f8-d3df066532f9/42f0bbb0-ca77-8168-80f8-d3df066532f9.mp3" length="7935744" type="audio/mpeg"/>
       <itunes:duration>471</itunes:duration>
-    </item>
-    <item>
-      <title>William Dalrymple on the East India Company and Today's Tech Giants</title>
-      <guid isPermaLink="false">notion-42e0bbb0-ca77-81f4-b14f-e0ba785ba888</guid>
-      <pubDate>Sun, 06 Dec 2026 17:43:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42e0bbb0-ca77-81f4-b14f-e0ba785ba888/42e0bbb0-ca77-81f4-b14f-e0ba785ba888.mp3" length="5064192" type="audio/mpeg"/>
-      <itunes:duration>316</itunes:duration>
     </item>
   </channel>
 </rss>
