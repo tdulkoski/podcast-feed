@@ -33,6 +33,20 @@
       <itunes:duration>467</itunes:duration>
     </item>
     <item>
+      <title>Every - When You Should Actually Fine-tune Your Own Model</title>
+      <guid isPermaLink="false">notion-4390bbb0-ca77-81ba-b00e-f026069a54bf</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4390bbb0-ca77-81ba-b00e-f026069a54bf/4390bbb0-ca77-81ba-b00e-f026069a54bf.mp3" length="5730048" type="audio/mpeg"/>
+      <itunes:duration>348</itunes:duration>
+    </item>
+    <item>
+      <title>Chris Williamson - How To Turn Your Pain Into Greatness - Sylvester Stallone</title>
+      <guid isPermaLink="false">notion-4390bbb0-ca77-81d1-a302-c6dc3e3ba82c</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4390bbb0-ca77-81d1-a302-c6dc3e3ba82c/4390bbb0-ca77-81d1-a302-c6dc3e3ba82c.mp3" length="6328704" type="audio/mpeg"/>
+      <itunes:duration>431</itunes:duration>
+    </item>
+    <item>
       <title>Trust but Verify in the Age of AI (CIS Podcast Episode 218, with Dr. Betsy Cooper)</title>
       <guid isPermaLink="false">notion-4380bbb0-ca77-8169-825d-d51b43fcdf58</guid>
       <pubDate>Wed, 16 Dec 2026 14:58:00 +0000</pubDate>
@@ -346,20 +360,6 @@
       <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42f0bbb0-ca77-818a-acd4-ef16c3309b0a/42f0bbb0-ca77-818a-acd4-ef16c3309b0a.mp3" length="7523712" type="audio/mpeg"/>
       <itunes:duration>432</itunes:duration>
-    </item>
-    <item>
-      <title>Chris Williamson - Red Rising: An Excessive Deep Dive With The Author - Pierce Brown</title>
-      <guid isPermaLink="false">notion-42f0bbb0-ca77-8137-87ba-e1b90aa5bf73</guid>
-      <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42f0bbb0-ca77-8137-87ba-e1b90aa5bf73/42f0bbb0-ca77-8137-87ba-e1b90aa5bf73.mp3" length="5960064" type="audio/mpeg"/>
-      <itunes:duration>361</itunes:duration>
-    </item>
-    <item>
-      <title>Every - Runway’s Bet on Live Video as Software</title>
-      <guid isPermaLink="false">notion-42f0bbb0-ca77-8190-a963-f6646043d769</guid>
-      <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42f0bbb0-ca77-8190-a963-f6646043d769/42f0bbb0-ca77-8190-a963-f6646043d769.mp3" length="6956928" type="audio/mpeg"/>
-      <itunes:duration>431</itunes:duration>
     </item>
   </channel>
 </rss>
