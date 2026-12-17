@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Windows Weekly - No Touching! - IIS Vulnerability, Microsoft Store Awards 2026, &amp; VSR</title>
+      <guid isPermaLink="false">notion-4390bbb0-ca77-81ee-8903-e98887e4dbd8</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4390bbb0-ca77-81ee-8903-e98887e4dbd8/4390bbb0-ca77-81ee-8903-e98887e4dbd8.mp3" length="7592064" type="audio/mpeg"/>
+      <itunes:duration>477</itunes:duration>
+    </item>
+    <item>
       <title>Trust but Verify in the Age of AI (CIS Podcast Episode 218, with Dr. Betsy Cooper)</title>
       <guid isPermaLink="false">notion-4380bbb0-ca77-8169-825d-d51b43fcdf58</guid>
       <pubDate>Wed, 16 Dec 2026 14:58:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Sun, 06 Dec 2026 17:43:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42e0bbb0-ca77-81f4-b14f-e0ba785ba888/42e0bbb0-ca77-81f4-b14f-e0ba785ba888.mp3" length="5064192" type="audio/mpeg"/>
       <itunes:duration>316</itunes:duration>
-    </item>
-    <item>
-      <title>The AI Daily Brief - 15 Ideas for Doing More With AI Right Now</title>
-      <guid isPermaLink="false">notion-42e0bbb0-ca77-8157-a2b4-cafd616806a0</guid>
-      <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42e0bbb0-ca77-8157-a2b4-cafd616806a0/42e0bbb0-ca77-8157-a2b4-cafd616806a0.mp3" length="6561024" type="audio/mpeg"/>
-      <itunes:duration>442</itunes:duration>
     </item>
   </channel>
 </rss>
