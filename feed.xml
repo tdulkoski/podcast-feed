@@ -40,6 +40,13 @@
       <itunes:duration>576</itunes:duration>
     </item>
     <item>
+      <title>The AI Daily Brief - The Two Great Fears Driving the AI Debate</title>
+      <guid isPermaLink="false">notion-4390bbb0-ca77-81f9-9141-e748b6dc074d</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4390bbb0-ca77-81f9-9141-e748b6dc074d/4390bbb0-ca77-81f9-9141-e748b6dc074d.mp3" length="6576768" type="audio/mpeg"/>
+      <itunes:duration>376</itunes:duration>
+    </item>
+    <item>
       <title>Discover Your Reading Type and Build a Life-Changing Love of Books (AOM Podcast with Stephen Reese)</title>
       <guid isPermaLink="false">notion-4370bbb0-ca77-81ac-8cc4-d0b3527991e6</guid>
       <pubDate>Tue, 15 Dec 2026 12:55:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42e0bbb0-ca77-8157-a2b4-cafd616806a0/42e0bbb0-ca77-8157-a2b4-cafd616806a0.mp3" length="6561024" type="audio/mpeg"/>
       <itunes:duration>442</itunes:duration>
-    </item>
-    <item>
-      <title>George Loewenstein on Misery, Emotions, and the Limits of Behavioral Economics</title>
-      <guid isPermaLink="false">notion-42d0bbb0-ca77-81d7-a6d3-f4c8098953c3</guid>
-      <pubDate>Sat, 05 Dec 2026 22:52:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42d0bbb0-ca77-81d7-a6d3-f4c8098953c3/42d0bbb0-ca77-81d7-a6d3-f4c8098953c3.mp3" length="5552640" type="audio/mpeg"/>
-      <itunes:duration>334</itunes:duration>
     </item>
   </channel>
 </rss>
