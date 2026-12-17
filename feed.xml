@@ -47,6 +47,13 @@
       <itunes:duration>431</itunes:duration>
     </item>
     <item>
+      <title>Real Python - What __init__.py Really Does in a Python Package</title>
+      <guid isPermaLink="false">notion-4390bbb0-ca77-81b3-b2ff-e54dbdab6b37</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4390bbb0-ca77-81b3-b2ff-e54dbdab6b37/4390bbb0-ca77-81b3-b2ff-e54dbdab6b37.mp3" length="4510848" type="audio/mpeg"/>
+      <itunes:duration>271</itunes:duration>
+    </item>
+    <item>
       <title>Trust but Verify in the Age of AI (CIS Podcast Episode 218, with Dr. Betsy Cooper)</title>
       <guid isPermaLink="false">notion-4380bbb0-ca77-8169-825d-d51b43fcdf58</guid>
       <pubDate>Wed, 16 Dec 2026 14:58:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42f0bbb0-ca77-817d-82ca-c80ef50ad422/42f0bbb0-ca77-817d-82ca-c80ef50ad422.mp3" length="6460800" type="audio/mpeg"/>
       <itunes:duration>427</itunes:duration>
-    </item>
-    <item>
-      <title>Huberman Lab - Master Focus, Learning and Creativity | Dr. Vinod Menon</title>
-      <guid isPermaLink="false">notion-42f0bbb0-ca77-818a-acd4-ef16c3309b0a</guid>
-      <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-42f0bbb0-ca77-818a-acd4-ef16c3309b0a/42f0bbb0-ca77-818a-acd4-ef16c3309b0a.mp3" length="7523712" type="audio/mpeg"/>
-      <itunes:duration>432</itunes:duration>
     </item>
   </channel>
 </rss>
