@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Inside Tech's Fastest-Growing Role: Why Everyone Is Hiring Forward Deployed Engineers (Lenny's Podcast, with Jack Gaul)</title>
+      <guid isPermaLink="false">notion-43c0bbb0-ca77-81dd-ab25-f7f8de4a933a</guid>
+      <pubDate>Sun, 20 Dec 2026 20:44:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-43c0bbb0-ca77-81dd-ab25-f7f8de4a933a/43c0bbb0-ca77-81dd-ab25-f7f8de4a933a.mp3" length="5217408" type="audio/mpeg"/>
+      <itunes:duration>306</itunes:duration>
+    </item>
+    <item>
       <title>Chris Williamson - Ancient Rome, Christianity &amp; Charles Dickens - Tom Holland</title>
       <guid isPermaLink="false">notion-43b0bbb0-ca77-81a5-a77c-cd631bae1a50</guid>
       <pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4300bbb0-ca77-815d-8c2d-c9de71de3983/4300bbb0-ca77-815d-8c2d-c9de71de3983.mp3" length="6792960" type="audio/mpeg"/>
       <itunes:duration>400</itunes:duration>
-    </item>
-    <item>
-      <title>Meb Faber's Year-End Outlook: Buffett's Legacy and 2027</title>
-      <guid isPermaLink="false">notion-4300bbb0-ca77-8164-8bb9-c3a1996cad79</guid>
-      <pubDate>Tue, 08 Dec 2026 11:09:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4300bbb0-ca77-8164-8bb9-c3a1996cad79/4300bbb0-ca77-8164-8bb9-c3a1996cad79.mp3" length="5468160" type="audio/mpeg"/>
-      <itunes:duration>333</itunes:duration>
     </item>
   </channel>
 </rss>
