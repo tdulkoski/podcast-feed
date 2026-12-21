@@ -26,6 +26,34 @@
       <itunes:duration>522</itunes:duration>
     </item>
     <item>
+      <title>Every - We Tested Opus 5.6! It’s Great, But…</title>
+      <guid isPermaLink="false">notion-43d0bbb0-ca77-81c0-b3f8-e5cb34f38b6c</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-43d0bbb0-ca77-81c0-b3f8-e5cb34f38b6c/43d0bbb0-ca77-81c0-b3f8-e5cb34f38b6c.mp3" length="5342208" type="audio/mpeg"/>
+      <itunes:duration>328</itunes:duration>
+    </item>
+    <item>
+      <title>The AI Daily Brief - The Most Important AI Stories of 2026</title>
+      <guid isPermaLink="false">notion-43d0bbb0-ca77-81a2-8013-c56dce12d10f</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-43d0bbb0-ca77-81a2-8013-c56dce12d10f/43d0bbb0-ca77-81a2-8013-c56dce12d10f.mp3" length="6860544" type="audio/mpeg"/>
+      <itunes:duration>421</itunes:duration>
+    </item>
+    <item>
+      <title>The AI Daily Brief - Outrage at Anthropic's Newest Policy</title>
+      <guid isPermaLink="false">notion-43d0bbb0-ca77-8172-8c3b-cf10186253c0</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-43d0bbb0-ca77-8172-8c3b-cf10186253c0/43d0bbb0-ca77-8172-8c3b-cf10186253c0.mp3" length="7830912" type="audio/mpeg"/>
+      <itunes:duration>472</itunes:duration>
+    </item>
+    <item>
+      <title>The AI Daily Brief - 12 Ways Real People Are Using AI</title>
+      <guid isPermaLink="false">notion-43d0bbb0-ca77-81c2-9ba1-e7fb3ee60740</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-43d0bbb0-ca77-81c2-9ba1-e7fb3ee60740/43d0bbb0-ca77-81c2-9ba1-e7fb3ee60740.mp3" length="8501376" type="audio/mpeg"/>
+      <itunes:duration>548</itunes:duration>
+    </item>
+    <item>
       <title>Inside Tech's Fastest-Growing Role: Why Everyone Is Hiring Forward Deployed Engineers (Lenny's Podcast, with Jack Gaul)</title>
       <guid isPermaLink="false">notion-43c0bbb0-ca77-81dd-ab25-f7f8de4a933a</guid>
       <pubDate>Sun, 20 Dec 2026 20:44:00 +0000</pubDate>
@@ -332,34 +360,6 @@
       <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4310bbb0-ca77-819f-b11e-d98598dd7af8/4310bbb0-ca77-819f-b11e-d98598dd7af8.mp3" length="7675776" type="audio/mpeg"/>
       <itunes:duration>401</itunes:duration>
-    </item>
-    <item>
-      <title>Every - Is AI Overvalued? A VC and a Hedge Fund CEO Weigh In</title>
-      <guid isPermaLink="false">notion-4310bbb0-ca77-81ec-a70f-c4868a4c1077</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4310bbb0-ca77-81ec-a70f-c4868a4c1077/4310bbb0-ca77-81ec-a70f-c4868a4c1077.mp3" length="7392768" type="audio/mpeg"/>
-      <itunes:duration>470</itunes:duration>
-    </item>
-    <item>
-      <title>The AI Daily Brief - The Nationalization of AI</title>
-      <guid isPermaLink="false">notion-4310bbb0-ca77-8163-b509-cc0d781c1925</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4310bbb0-ca77-8163-b509-cc0d781c1925/4310bbb0-ca77-8163-b509-cc0d781c1925.mp3" length="7597824" type="audio/mpeg"/>
-      <itunes:duration>445</itunes:duration>
-    </item>
-    <item>
-      <title>Animal Spirits - Is Bitcoin Really Dead This Time? | Animal Spirits 494</title>
-      <guid isPermaLink="false">notion-4380bbb0-ca77-8171-bc17-eef0a805f260</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4380bbb0-ca77-8171-bc17-eef0a805f260/4380bbb0-ca77-8171-bc17-eef0a805f260.mp3" length="9505152" type="audio/mpeg"/>
-      <itunes:duration>616</itunes:duration>
-    </item>
-    <item>
-      <title>Health and Fitness Trends: Which Are Worth the Hype? (AOM Podcast with Brady Holmer)</title>
-      <guid isPermaLink="false">notion-4300bbb0-ca77-8164-9f3c-f2e13e215d85</guid>
-      <pubDate>Tue, 08 Dec 2026 16:59:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4300bbb0-ca77-8164-9f3c-f2e13e215d85/4300bbb0-ca77-8164-9f3c-f2e13e215d85.mp3" length="5089920" type="audio/mpeg"/>
-      <itunes:duration>306</itunes:duration>
     </item>
   </channel>
 </rss>
