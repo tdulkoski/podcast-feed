@@ -19,6 +19,13 @@
       <itunes:duration>444</itunes:duration>
     </item>
     <item>
+      <title>Chris Williamson - The Life-Changing Philosophy That History Tried To Bury - Jonny Thomson (4K)</title>
+      <guid isPermaLink="false">notion-43d0bbb0-ca77-81ad-a616-c69e8142bb62</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-43d0bbb0-ca77-81ad-a616-c69e8142bb62/43d0bbb0-ca77-81ad-a616-c69e8142bb62.mp3" length="8049024" type="audio/mpeg"/>
+      <itunes:duration>522</itunes:duration>
+    </item>
+    <item>
       <title>Inside Tech's Fastest-Growing Role: Why Everyone Is Hiring Forward Deployed Engineers (Lenny's Podcast, with Jack Gaul)</title>
       <guid isPermaLink="false">notion-43c0bbb0-ca77-81dd-ab25-f7f8de4a933a</guid>
       <pubDate>Sun, 20 Dec 2026 20:44:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Tue, 08 Dec 2026 16:59:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4300bbb0-ca77-8164-9f3c-f2e13e215d85/4300bbb0-ca77-8164-9f3c-f2e13e215d85.mp3" length="5089920" type="audio/mpeg"/>
       <itunes:duration>306</itunes:duration>
-    </item>
-    <item>
-      <title>Every - Turn Your AI Vibe Checks Into Evals</title>
-      <guid isPermaLink="false">notion-4300bbb0-ca77-8137-a91d-fc73245c31c4</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4300bbb0-ca77-8137-a91d-fc73245c31c4/4300bbb0-ca77-8137-a91d-fc73245c31c4.mp3" length="7424256" type="audio/mpeg"/>
-      <itunes:duration>498</itunes:duration>
     </item>
   </channel>
 </rss>
