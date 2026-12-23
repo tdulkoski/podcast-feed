@@ -19,6 +19,13 @@
       <itunes:duration>337</itunes:duration>
     </item>
     <item>
+      <title>The AI Daily Brief - Opus 5.6's Powerful Mixed-Bag</title>
+      <guid isPermaLink="false">notion-43f0bbb0-ca77-81b0-abbf-ec33cbbf941e</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-43f0bbb0-ca77-81b0-abbf-ec33cbbf941e/43f0bbb0-ca77-81b0-abbf-ec33cbbf941e.mp3" length="5134080" type="audio/mpeg"/>
+      <itunes:duration>286</itunes:duration>
+    </item>
+    <item>
       <title>Huberman Lab - How Psychedelics Change Your Brain | Dr. Gül Dölen</title>
       <guid isPermaLink="false">notion-43d0bbb0-ca77-81f1-bd09-f863a439ff58</guid>
       <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4320bbb0-ca77-814c-95d8-d12578046ca8/4320bbb0-ca77-814c-95d8-d12578046ca8.mp3" length="6331776" type="audio/mpeg"/>
       <itunes:duration>356</itunes:duration>
-    </item>
-    <item>
-      <title>Ryan Holiday on Building the Courage to Do Anything</title>
-      <guid isPermaLink="false">notion-4310bbb0-ca77-8126-81c4-e749050bfc5d</guid>
-      <pubDate>Wed, 09 Dec 2026 23:42:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4310bbb0-ca77-8126-81c4-e749050bfc5d/4310bbb0-ca77-8126-81c4-e749050bfc5d.mp3" length="4367232" type="audio/mpeg"/>
-      <itunes:duration>286</itunes:duration>
     </item>
   </channel>
 </rss>
