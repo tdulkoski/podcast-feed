@@ -19,6 +19,27 @@
       <itunes:duration>359</itunes:duration>
     </item>
     <item>
+      <title>Animal Spirits - Should Credit Card Rates Be Capped? | Animal Spirits 496</title>
+      <guid isPermaLink="false">notion-43f0bbb0-ca77-816d-9166-e56753533b6b</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-43f0bbb0-ca77-816d-9166-e56753533b6b/43f0bbb0-ca77-816d-9166-e56753533b6b.mp3" length="7375872" type="audio/mpeg"/>
+      <itunes:duration>398</itunes:duration>
+    </item>
+    <item>
+      <title>A Christmas Protocol (2049): Rating ACSM's 2027 Fitness Trends (Barbell Medicine)</title>
+      <guid isPermaLink="false">notion-43f0bbb0-ca77-818c-8a06-c3baf6b0b5a1</guid>
+      <pubDate>Wed, 23 Dec 2026 11:25:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-43f0bbb0-ca77-818c-8a06-c3baf6b0b5a1/43f0bbb0-ca77-818c-8a06-c3baf6b0b5a1.mp3" length="5144832" type="audio/mpeg"/>
+      <itunes:duration>304</itunes:duration>
+    </item>
+    <item>
+      <title>The Bittersweet Lesson of AI: Ethan Mollick on Coexistence (EconTalk, with Russ Roberts)</title>
+      <guid isPermaLink="false">notion-43f0bbb0-ca77-8135-a34a-c847ac4df211</guid>
+      <pubDate>Wed, 23 Dec 2026 11:10:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-43f0bbb0-ca77-8135-a34a-c847ac4df211/43f0bbb0-ca77-8135-a34a-c847ac4df211.mp3" length="5425920" type="audio/mpeg"/>
+      <itunes:duration>336</itunes:duration>
+    </item>
+    <item>
       <title>Why AI Is Creating a Boom of New Artists: Inside the Next Creator Economy (Lenny's Podcast, with Jack, CPO of Suno)</title>
       <guid isPermaLink="false">notion-43f0bbb0-ca77-819d-b771-e958d47490c0</guid>
       <pubDate>Wed, 23 Dec 2026 00:30:00 +0000</pubDate>
@@ -339,27 +360,6 @@
       <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4320bbb0-ca77-8146-8783-e423f3522d68/4320bbb0-ca77-8146-8783-e423f3522d68.mp3" length="6569472" type="audio/mpeg"/>
       <itunes:duration>403</itunes:duration>
-    </item>
-    <item>
-      <title>Every - How to Future-Proof Your Career in the Age of AI</title>
-      <guid isPermaLink="false">notion-4320bbb0-ca77-8104-8cdc-cd4e69407e2e</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4320bbb0-ca77-8104-8cdc-cd4e69407e2e/4320bbb0-ca77-8104-8cdc-cd4e69407e2e.mp3" length="6216576" type="audio/mpeg"/>
-      <itunes:duration>369</itunes:duration>
-    </item>
-    <item>
-      <title>Chris Williamson - Why Your 20s Should Suck (if you do them right) - Dr Meg Jay</title>
-      <guid isPermaLink="false">notion-4320bbb0-ca77-8111-ba86-c30735fc98b6</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4320bbb0-ca77-8111-ba86-c30735fc98b6/4320bbb0-ca77-8111-ba86-c30735fc98b6.mp3" length="6811776" type="audio/mpeg"/>
-      <itunes:duration>430</itunes:duration>
-    </item>
-    <item>
-      <title>Real Python - Python Data Analysis: A James Bond Mission With pandas</title>
-      <guid isPermaLink="false">notion-4320bbb0-ca77-81d1-b4bb-dd771e1fe68d</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4320bbb0-ca77-81d1-b4bb-dd771e1fe68d/4320bbb0-ca77-81d1-b4bb-dd771e1fe68d.mp3" length="3836544" type="audio/mpeg"/>
-      <itunes:duration>234</itunes:duration>
     </item>
   </channel>
 </rss>
