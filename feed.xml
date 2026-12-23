@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Security Now - Gemini Titanium - When Malware Warns You</title>
+      <guid isPermaLink="false">notion-43f0bbb0-ca77-8189-996e-f883bc4191e7</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-43f0bbb0-ca77-8189-996e-f883bc4191e7/43f0bbb0-ca77-8189-996e-f883bc4191e7.mp3" length="7135488" type="audio/mpeg"/>
+      <itunes:duration>359</itunes:duration>
+    </item>
+    <item>
       <title>Why AI Is Creating a Boom of New Artists: Inside the Next Creator Economy (Lenny's Podcast, with Jack, CPO of Suno)</title>
       <guid isPermaLink="false">notion-43f0bbb0-ca77-819d-b771-e958d47490c0</guid>
       <pubDate>Wed, 23 Dec 2026 00:30:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4320bbb0-ca77-81d1-b4bb-dd771e1fe68d/4320bbb0-ca77-81d1-b4bb-dd771e1fe68d.mp3" length="3836544" type="audio/mpeg"/>
       <itunes:duration>234</itunes:duration>
-    </item>
-    <item>
-      <title>The AI Daily Brief - What I Got Right and Wrong About AI This Year</title>
-      <guid isPermaLink="false">notion-4320bbb0-ca77-814c-95d8-d12578046ca8</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4320bbb0-ca77-814c-95d8-d12578046ca8/4320bbb0-ca77-814c-95d8-d12578046ca8.mp3" length="6331776" type="audio/mpeg"/>
-      <itunes:duration>356</itunes:duration>
     </item>
   </channel>
 </rss>
