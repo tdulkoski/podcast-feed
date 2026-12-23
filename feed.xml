@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Magnesium: Deficiency, Supplements, Cognition and Sleep (The Drive AMA Rebroadcast)</title>
+      <guid isPermaLink="false">notion-43f0bbb0-ca77-8141-96fd-d231719bff56</guid>
+      <pubDate>Wed, 23 Dec 2026 18:03:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-43f0bbb0-ca77-8141-96fd-d231719bff56/43f0bbb0-ca77-8141-96fd-d231719bff56.mp3" length="4943232" type="audio/mpeg"/>
+      <itunes:duration>292</itunes:duration>
+    </item>
+    <item>
       <title>Security Now - Gemini Titanium - When Malware Warns You</title>
       <guid isPermaLink="false">notion-43f0bbb0-ca77-8189-996e-f883bc4191e7</guid>
       <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
@@ -24,6 +31,13 @@
       <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-43f0bbb0-ca77-816d-9166-e56753533b6b/43f0bbb0-ca77-816d-9166-e56753533b6b.mp3" length="7375872" type="audio/mpeg"/>
       <itunes:duration>398</itunes:duration>
+    </item>
+    <item>
+      <title>Every - How Sahil Lavingia Built an IRS App With Claude</title>
+      <guid isPermaLink="false">notion-43f0bbb0-ca77-8165-973d-e43184ca2373</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-43f0bbb0-ca77-8165-973d-e43184ca2373/43f0bbb0-ca77-8165-973d-e43184ca2373.mp3" length="6009984" type="audio/mpeg"/>
+      <itunes:duration>346</itunes:duration>
     </item>
     <item>
       <title>A Christmas Protocol (2049): Rating ACSM's 2027 Fitness Trends (Barbell Medicine)</title>
@@ -346,20 +360,6 @@
       <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4330bbb0-ca77-81d8-a11d-f4ebf8b5cfed/4330bbb0-ca77-81d8-a11d-f4ebf8b5cfed.mp3" length="5612544" type="audio/mpeg"/>
       <itunes:duration>329</itunes:duration>
-    </item>
-    <item>
-      <title>Windows Weekly - The Monkey Punches YOU! - Arke Is the File Explorer Replacement of Your Dreams</title>
-      <guid isPermaLink="false">notion-4320bbb0-ca77-812e-963c-e8772c082bf7</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4320bbb0-ca77-812e-963c-e8772c082bf7/4320bbb0-ca77-812e-963c-e8772c082bf7.mp3" length="5631360" type="audio/mpeg"/>
-      <itunes:duration>322</itunes:duration>
-    </item>
-    <item>
-      <title>Intelligent Machines Podcast - Toobin' It - Meta Glasses in the Wild</title>
-      <guid isPermaLink="false">notion-4320bbb0-ca77-8146-8783-e423f3522d68</guid>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4320bbb0-ca77-8146-8783-e423f3522d68/4320bbb0-ca77-8146-8783-e423f3522d68.mp3" length="6569472" type="audio/mpeg"/>
-      <itunes:duration>403</itunes:duration>
     </item>
   </channel>
 </rss>
