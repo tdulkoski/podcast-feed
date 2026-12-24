@@ -33,6 +33,20 @@
       <itunes:duration>294</itunes:duration>
     </item>
     <item>
+      <title>Real Python - How Python Dicts Find Any Key Without Searching</title>
+      <guid isPermaLink="false">notion-4400bbb0-ca77-8158-939b-f83a3b53a0af</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4400bbb0-ca77-8158-939b-f83a3b53a0af/4400bbb0-ca77-8158-939b-f83a3b53a0af.mp3" length="4169088" type="audio/mpeg"/>
+      <itunes:duration>236</itunes:duration>
+    </item>
+    <item>
+      <title>The AI Daily Brief - AI Projects for Your Holiday Break</title>
+      <guid isPermaLink="false">notion-4400bbb0-ca77-8174-abeb-e95b5af55420</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4400bbb0-ca77-8174-abeb-e95b5af55420/4400bbb0-ca77-8174-abeb-e95b5af55420.mp3" length="5936256" type="audio/mpeg"/>
+      <itunes:duration>346</itunes:duration>
+    </item>
+    <item>
       <title>A Christmas Protocol: Rating the ACSM 2027 Fitness Trends (Barbell Medicine)</title>
       <guid isPermaLink="false">notion-43f0bbb0-ca77-8124-9b8d-f2f5c4d1cd0d</guid>
       <pubDate>Wed, 23 Dec 2026 23:20:00 +0000</pubDate>
@@ -346,20 +360,6 @@
       <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4360bbb0-ca77-819b-a55a-efaef999b545/4360bbb0-ca77-819b-a55a-efaef999b545.mp3" length="7688448" type="audio/mpeg"/>
       <itunes:duration>473</itunes:duration>
-    </item>
-    <item>
-      <title>Why Aerobic Efficiency Matters More Than VO2 Max: Brian MacKenzie on Breathing and Training</title>
-      <guid isPermaLink="false">notion-4350bbb0-ca77-81d8-a6f8-d6dd2e1c3b30</guid>
-      <pubDate>Sun, 13 Dec 2026 01:32:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4350bbb0-ca77-81d8-a6f8-d6dd2e1c3b30/4350bbb0-ca77-81d8-a6f8-d6dd2e1c3b30.mp3" length="5632128" type="audio/mpeg"/>
-      <itunes:duration>332</itunes:duration>
-    </item>
-    <item>
-      <title>Edward Siedle on Public Pension Fees, Secrecy, and Using AI to Investigate</title>
-      <guid isPermaLink="false">notion-4340bbb0-ca77-814c-b324-f42ce9fa53ff</guid>
-      <pubDate>Sat, 12 Dec 2026 18:06:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4340bbb0-ca77-814c-b324-f42ce9fa53ff/4340bbb0-ca77-814c-b324-f42ce9fa53ff.mp3" length="5661696" type="audio/mpeg"/>
-      <itunes:duration>330</itunes:duration>
     </item>
   </channel>
 </rss>
