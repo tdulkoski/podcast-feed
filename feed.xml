@@ -12,6 +12,20 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Windows Weekly - A Breath of 30-Year-Old Air - Top Windows Story of 2026: Pain Points</title>
+      <guid isPermaLink="false">notion-4400bbb0-ca77-81f3-b3f5-dc97effdc0a2</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4400bbb0-ca77-81f3-b3f5-dc97effdc0a2/4400bbb0-ca77-81f3-b3f5-dc97effdc0a2.mp3" length="5794944" type="audio/mpeg"/>
+      <itunes:duration>303</itunes:duration>
+    </item>
+    <item>
+      <title>Intelligent Machines Podcast - It's a Toy! - From Math Breakthroughs to Cyber Risks</title>
+      <guid isPermaLink="false">notion-4400bbb0-ca77-811f-85fc-eb70282ca0bf</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4400bbb0-ca77-811f-85fc-eb70282ca0bf/4400bbb0-ca77-811f-85fc-eb70282ca0bf.mp3" length="4497408" type="audio/mpeg"/>
+      <itunes:duration>243</itunes:duration>
+    </item>
+    <item>
       <title>A Christmas Protocol: Rating the ACSM 2027 Fitness Trends (Barbell Medicine)</title>
       <guid isPermaLink="false">notion-43f0bbb0-ca77-8124-9b8d-f2f5c4d1cd0d</guid>
       <pubDate>Wed, 23 Dec 2026 23:20:00 +0000</pubDate>
@@ -346,20 +360,6 @@
       <pubDate>Sat, 12 Dec 2026 12:31:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4340bbb0-ca77-8157-adb2-cc811ffd5349/4340bbb0-ca77-8157-adb2-cc811ffd5349.mp3" length="4680576" type="audio/mpeg"/>
       <itunes:duration>271</itunes:duration>
-    </item>
-    <item>
-      <title>Chris Williamson - Why Ambitious Men Struggle To Find Love - Riley Green (live performance)</title>
-      <guid isPermaLink="false">notion-4340bbb0-ca77-81f7-8723-cddf67a100b1</guid>
-      <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4340bbb0-ca77-81f7-8723-cddf67a100b1/4340bbb0-ca77-81f7-8723-cddf67a100b1.mp3" length="6958464" type="audio/mpeg"/>
-      <itunes:duration>447</itunes:duration>
-    </item>
-    <item>
-      <title>Stu Phillips and Derek Van Every on Muscle Growth Myths and Misconceptions</title>
-      <guid isPermaLink="false">notion-4330bbb0-ca77-817d-a5d2-d64db0c814f8</guid>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4330bbb0-ca77-817d-a5d2-d64db0c814f8/4330bbb0-ca77-817d-a5d2-d64db0c814f8.mp3" length="5317248" type="audio/mpeg"/>
-      <itunes:duration>321</itunes:duration>
     </item>
   </channel>
 </rss>
