@@ -12,6 +12,20 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>A Christmas Protocol: Rating the ACSM 2027 Fitness Trends (Barbell Medicine)</title>
+      <guid isPermaLink="false">notion-43f0bbb0-ca77-8124-9b8d-f2f5c4d1cd0d</guid>
+      <pubDate>Wed, 23 Dec 2026 23:20:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-43f0bbb0-ca77-8124-9b8d-f2f5c4d1cd0d/43f0bbb0-ca77-8124-9b8d-f2f5c4d1cd0d.mp3" length="5430144" type="audio/mpeg"/>
+      <itunes:duration>328</itunes:duration>
+    </item>
+    <item>
+      <title>What Actually Works for Recovery, Brain Health and High Performance: Dr. Duncan French (Perform with Andy Galpin)</title>
+      <guid isPermaLink="false">notion-43f0bbb0-ca77-81b3-93a5-ed31def11cff</guid>
+      <pubDate>Wed, 23 Dec 2026 23:20:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-43f0bbb0-ca77-81b3-93a5-ed31def11cff/43f0bbb0-ca77-81b3-93a5-ed31def11cff.mp3" length="6239616" type="audio/mpeg"/>
+      <itunes:duration>363</itunes:duration>
+    </item>
+    <item>
       <title>Magnesium: Deficiency, Supplements, Cognition and Sleep (The Drive AMA Rebroadcast)</title>
       <guid isPermaLink="false">notion-43f0bbb0-ca77-8141-96fd-d231719bff56</guid>
       <pubDate>Wed, 23 Dec 2026 18:03:00 +0000</pubDate>
@@ -38,6 +52,13 @@
       <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-43f0bbb0-ca77-8165-973d-e43184ca2373/43f0bbb0-ca77-8165-973d-e43184ca2373.mp3" length="6009984" type="audio/mpeg"/>
       <itunes:duration>346</itunes:duration>
+    </item>
+    <item>
+      <title>The AI Daily Brief - The New Age of AI Models We Can t Use</title>
+      <guid isPermaLink="false">notion-43f0bbb0-ca77-81e7-8a7e-e07876a838d9</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-43f0bbb0-ca77-81e7-8a7e-e07876a838d9/43f0bbb0-ca77-81e7-8a7e-e07876a838d9.mp3" length="6660864" type="audio/mpeg"/>
+      <itunes:duration>354</itunes:duration>
     </item>
     <item>
       <title>A Christmas Protocol (2049): Rating ACSM's 2027 Fitness Trends (Barbell Medicine)</title>
@@ -339,27 +360,6 @@
       <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4330bbb0-ca77-817d-a5d2-d64db0c814f8/4330bbb0-ca77-817d-a5d2-d64db0c814f8.mp3" length="5317248" type="audio/mpeg"/>
       <itunes:duration>321</itunes:duration>
-    </item>
-    <item>
-      <title>Every - GPT 6.3 Astra Is Good. That’s Still Not Enough.</title>
-      <guid isPermaLink="false">notion-4330bbb0-ca77-81f2-9b70-e400cb150b87</guid>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4330bbb0-ca77-81f2-9b70-e400cb150b87/4330bbb0-ca77-81f2-9b70-e400cb150b87.mp3" length="5114496" type="audio/mpeg"/>
-      <itunes:duration>321</itunes:duration>
-    </item>
-    <item>
-      <title>Real Python - Setting Up Python Projects for Agentic Coding and Refactoring | Real Python Podcast #322</title>
-      <guid isPermaLink="false">notion-4330bbb0-ca77-8124-a882-d86714626802</guid>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4330bbb0-ca77-8124-a882-d86714626802/4330bbb0-ca77-8124-a882-d86714626802.mp3" length="6855936" type="audio/mpeg"/>
-      <itunes:duration>392</itunes:duration>
-    </item>
-    <item>
-      <title>The AI Daily Brief - AI Pause Policy</title>
-      <guid isPermaLink="false">notion-4330bbb0-ca77-81d8-a11d-f4ebf8b5cfed</guid>
-      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4330bbb0-ca77-81d8-a11d-f4ebf8b5cfed/4330bbb0-ca77-81d8-a11d-f4ebf8b5cfed.mp3" length="5612544" type="audio/mpeg"/>
-      <itunes:duration>329</itunes:duration>
     </item>
   </channel>
 </rss>
