@@ -26,6 +26,13 @@
       <itunes:duration>243</itunes:duration>
     </item>
     <item>
+      <title>Chris Williamson - The Best Moments Of Modern Wisdom (2026)</title>
+      <guid isPermaLink="false">notion-4400bbb0-ca77-81d2-a004-d900a9897e95</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4400bbb0-ca77-81d2-a004-d900a9897e95/4400bbb0-ca77-81d2-a004-d900a9897e95.mp3" length="5402880" type="audio/mpeg"/>
+      <itunes:duration>294</itunes:duration>
+    </item>
+    <item>
       <title>A Christmas Protocol: Rating the ACSM 2027 Fitness Trends (Barbell Medicine)</title>
       <guid isPermaLink="false">notion-43f0bbb0-ca77-8124-9b8d-f2f5c4d1cd0d</guid>
       <pubDate>Wed, 23 Dec 2026 23:20:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Sat, 12 Dec 2026 18:06:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4340bbb0-ca77-814c-b324-f42ce9fa53ff/4340bbb0-ca77-814c-b324-f42ce9fa53ff.mp3" length="5661696" type="audio/mpeg"/>
       <itunes:duration>330</itunes:duration>
-    </item>
-    <item>
-      <title>Is a Chatbot as Good as a Therapist? Nick Jacobson on Therabot and Mental Health Care</title>
-      <guid isPermaLink="false">notion-4340bbb0-ca77-8157-adb2-cc811ffd5349</guid>
-      <pubDate>Sat, 12 Dec 2026 12:31:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4340bbb0-ca77-8157-adb2-cc811ffd5349/4340bbb0-ca77-8157-adb2-cc811ffd5349.mp3" length="4680576" type="audio/mpeg"/>
-      <itunes:duration>271</itunes:duration>
     </item>
   </channel>
 </rss>
