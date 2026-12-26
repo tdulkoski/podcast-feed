@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>ETFs Are Eating Asset Management: Eric Balchunas on Bogle, Bitcoin, and Weird ETFs (Meb Faber Show)</title>
+      <guid isPermaLink="false">notion-4420bbb0-ca77-81db-801c-c48a5b60e86a</guid>
+      <pubDate>Sat, 26 Dec 2026 14:48:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4420bbb0-ca77-81db-801c-c48a5b60e86a/4420bbb0-ca77-81db-801c-c48a5b60e86a.mp3" length="4705536" type="audio/mpeg"/>
+      <itunes:duration>290</itunes:duration>
+    </item>
+    <item>
       <title>What Does It Mean to Be an Authentic Person? (Stuff You Should Know)</title>
       <guid isPermaLink="false">notion-4420bbb0-ca77-812c-959b-de34ccd41b39</guid>
       <pubDate>Sat, 26 Dec 2026 13:04:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4360bbb0-ca77-810e-9892-fcf40a5ff6a9/4360bbb0-ca77-810e-9892-fcf40a5ff6a9.mp3" length="6883968" type="audio/mpeg"/>
       <itunes:duration>409</itunes:duration>
-    </item>
-    <item>
-      <title>The AI Daily Brief - How OpenAI Astra 6.3 Changes AI Building</title>
-      <guid isPermaLink="false">notion-4360bbb0-ca77-818a-9d89-ee4558f53d54</guid>
-      <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4360bbb0-ca77-818a-9d89-ee4558f53d54/4360bbb0-ca77-818a-9d89-ee4558f53d54.mp3" length="7116672" type="audio/mpeg"/>
-      <itunes:duration>440</itunes:duration>
     </item>
   </channel>
 </rss>
