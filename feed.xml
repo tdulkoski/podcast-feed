@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Real Python - How to Build AI Apps and Agents With Python</title>
+      <guid isPermaLink="false">notion-4430bbb0-ca77-8139-9203-de5066dfd794</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4430bbb0-ca77-8139-9203-de5066dfd794/4430bbb0-ca77-8139-9203-de5066dfd794.mp3" length="471936" type="audio/mpeg"/>
+      <itunes:duration>25</itunes:duration>
+    </item>
+    <item>
       <title>ETFs Are Eating Asset Management: Eric Balchunas on Bogle, Bitcoin, and Weird ETFs (Meb Faber Show)</title>
       <guid isPermaLink="false">notion-4420bbb0-ca77-81db-801c-c48a5b60e86a</guid>
       <pubDate>Sat, 26 Dec 2026 14:48:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Mon, 14 Dec 2026 21:38:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4360bbb0-ca77-8142-b3a9-eef872bf5b55/4360bbb0-ca77-8142-b3a9-eef872bf5b55.mp3" length="4073472" type="audio/mpeg"/>
       <itunes:duration>253</itunes:duration>
-    </item>
-    <item>
-      <title>Huberman Lab - Maximize Whole-Body Health &amp; Vigor with Science | Dr. Daniel Lieberman</title>
-      <guid isPermaLink="false">notion-4360bbb0-ca77-8178-95a4-ec676c4bc417</guid>
-      <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4360bbb0-ca77-8178-95a4-ec676c4bc417/4360bbb0-ca77-8178-95a4-ec676c4bc417.mp3" length="7711488" type="audio/mpeg"/>
-      <itunes:duration>462</itunes:duration>
     </item>
   </channel>
 </rss>
