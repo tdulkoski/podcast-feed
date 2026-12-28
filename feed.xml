@@ -26,6 +26,20 @@
       <itunes:duration>342</itunes:duration>
     </item>
     <item>
+      <title>Huberman Lab - Improve Fascia for Health, Mobility &amp; Pain Relief</title>
+      <guid isPermaLink="false">notion-4440bbb0-ca77-81a3-b33f-d11b1597b229</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4440bbb0-ca77-81a3-b33f-d11b1597b229/4440bbb0-ca77-81a3-b33f-d11b1597b229.mp3" length="3854208" type="audio/mpeg"/>
+      <itunes:duration>206</itunes:duration>
+    </item>
+    <item>
+      <title>Every - How to Think About AI Learning Environments</title>
+      <guid isPermaLink="false">notion-4440bbb0-ca77-8164-9699-ec9a012ddd67</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4440bbb0-ca77-8164-9699-ec9a012ddd67/4440bbb0-ca77-8164-9699-ec9a012ddd67.mp3" length="5400576" type="audio/mpeg"/>
+      <itunes:duration>308</itunes:duration>
+    </item>
+    <item>
       <title>Real Python - How to Build AI Apps and Agents With Python</title>
       <guid isPermaLink="false">notion-4430bbb0-ca77-8139-9203-de5066dfd794</guid>
       <pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
@@ -346,20 +360,6 @@
       <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4370bbb0-ca77-8102-8aed-c18b3d0472d3/4370bbb0-ca77-8102-8aed-c18b3d0472d3.mp3" length="5552256" type="audio/mpeg"/>
       <itunes:duration>380</itunes:duration>
-    </item>
-    <item>
-      <title>Every - Dia: The Browser Company's $610 Million Second Act</title>
-      <guid isPermaLink="false">notion-4370bbb0-ca77-815f-baec-dfd532813e6c</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4370bbb0-ca77-815f-baec-dfd532813e6c/4370bbb0-ca77-815f-baec-dfd532813e6c.mp3" length="2162304" type="audio/mpeg"/>
-      <itunes:duration>154</itunes:duration>
-    </item>
-    <item>
-      <title>The AI Daily Brief - A Potentially Massive Shift in How We Use AI</title>
-      <guid isPermaLink="false">notion-4380bbb0-ca77-8123-8e86-d5832d0edec0</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4380bbb0-ca77-8123-8e86-d5832d0edec0/4380bbb0-ca77-8123-8e86-d5832d0edec0.mp3" length="7981824" type="audio/mpeg"/>
-      <itunes:duration>482</itunes:duration>
     </item>
   </channel>
 </rss>
