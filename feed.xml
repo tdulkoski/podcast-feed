@@ -47,6 +47,13 @@
       <itunes:duration>337</itunes:duration>
     </item>
     <item>
+      <title>The AI Daily Brief - A 2027 AI Plan for Your Company</title>
+      <guid isPermaLink="false">notion-4440bbb0-ca77-81bc-8573-cc544cdf402d</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4440bbb0-ca77-81bc-8573-cc544cdf402d/4440bbb0-ca77-81bc-8573-cc544cdf402d.mp3" length="7012224" type="audio/mpeg"/>
+      <itunes:duration>376</itunes:duration>
+    </item>
+    <item>
       <title>Real Python - How to Build AI Apps and Agents With Python</title>
       <guid isPermaLink="false">notion-4430bbb0-ca77-8139-9203-de5066dfd794</guid>
       <pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4370bbb0-ca77-81cd-b846-f0987a3ced04/4370bbb0-ca77-81cd-b846-f0987a3ced04.mp3" length="4378368" type="audio/mpeg"/>
       <itunes:duration>314</itunes:duration>
-    </item>
-    <item>
-      <title>Algo Advantage - The Art &amp; Science of True Backtesting-Rob Carver-058</title>
-      <guid isPermaLink="false">notion-4370bbb0-ca77-81a8-80b0-fdb95683d500</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4370bbb0-ca77-81a8-80b0-fdb95683d500/4370bbb0-ca77-81a8-80b0-fdb95683d500.mp3" length="6738816" type="audio/mpeg"/>
-      <itunes:duration>405</itunes:duration>
     </item>
   </channel>
 </rss>
