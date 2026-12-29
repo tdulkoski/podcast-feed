@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>The Future of Math with David Bessis (EconTalk)</title>
+      <guid isPermaLink="false">notion-4450bbb0-ca77-81ae-9510-c665b359d280</guid>
+      <pubDate>Tue, 29 Dec 2026 11:05:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4450bbb0-ca77-81ae-9510-c665b359d280/4450bbb0-ca77-81ae-9510-c665b359d280.mp3" length="5627904" type="audio/mpeg"/>
+      <itunes:duration>347</itunes:duration>
+    </item>
+    <item>
       <title>The AI Daily Brief - How What Using AI Means Changed This Year</title>
       <guid isPermaLink="false">notion-4440bbb0-ca77-81f7-bef1-e2c1c8fd663f</guid>
       <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Tue, 15 Dec 2026 12:55:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4370bbb0-ca77-81ac-8cc4-d0b3527991e6/4370bbb0-ca77-81ac-8cc4-d0b3527991e6.mp3" length="4373376" type="audio/mpeg"/>
       <itunes:duration>277</itunes:duration>
-    </item>
-    <item>
-      <title>Every - OpenAI’s Skydive Is So Fast We Asked It to Slow Down</title>
-      <guid isPermaLink="false">notion-4370bbb0-ca77-81cd-b846-f0987a3ced04</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4370bbb0-ca77-81cd-b846-f0987a3ced04/4370bbb0-ca77-81cd-b846-f0987a3ced04.mp3" length="4378368" type="audio/mpeg"/>
-      <itunes:duration>314</itunes:duration>
     </item>
   </channel>
 </rss>
