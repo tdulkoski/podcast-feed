@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Every - AI Makes Your Brand Look Boring</title>
+      <guid isPermaLink="false">notion-4450bbb0-ca77-81b5-ac8c-f0e26f0aa98d</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4450bbb0-ca77-81b5-ac8c-f0e26f0aa98d/4450bbb0-ca77-81b5-ac8c-f0e26f0aa98d.mp3" length="5551488" type="audio/mpeg"/>
+      <itunes:duration>325</itunes:duration>
+    </item>
+    <item>
       <title>The Future of Math with David Bessis (EconTalk)</title>
       <guid isPermaLink="false">notion-4450bbb0-ca77-81ae-9510-c665b359d280</guid>
       <pubDate>Tue, 29 Dec 2026 11:05:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4390bbb0-ca77-81f9-9141-e748b6dc074d/4390bbb0-ca77-81f9-9141-e748b6dc074d.mp3" length="6576768" type="audio/mpeg"/>
       <itunes:duration>376</itunes:duration>
-    </item>
-    <item>
-      <title>Discover Your Reading Type and Build a Life-Changing Love of Books (AOM Podcast with Stephen Reese)</title>
-      <guid isPermaLink="false">notion-4370bbb0-ca77-81ac-8cc4-d0b3527991e6</guid>
-      <pubDate>Tue, 15 Dec 2026 12:55:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4370bbb0-ca77-81ac-8cc4-d0b3527991e6/4370bbb0-ca77-81ac-8cc4-d0b3527991e6.mp3" length="4373376" type="audio/mpeg"/>
-      <itunes:duration>277</itunes:duration>
     </item>
   </channel>
 </rss>
