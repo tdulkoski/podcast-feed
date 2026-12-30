@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Building the SANS Internet Storm Center: Johannes Ullrich's Lessons from 26 Years</title>
+      <guid isPermaLink="false">notion-4460bbb0-ca77-81e2-93fd-cba596055610</guid>
+      <pubDate>Wed, 30 Dec 2026 22:03:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4460bbb0-ca77-81e2-93fd-cba596055610/4460bbb0-ca77-81e2-93fd-cba596055610.mp3" length="5186688" type="audio/mpeg"/>
+      <itunes:duration>336</itunes:duration>
+    </item>
+    <item>
       <title>Every - The AI Predictions We Got Right in 2026</title>
       <guid isPermaLink="false">notion-4460bbb0-ca77-8129-a729-f5a6160b740b</guid>
       <pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4390bbb0-ca77-81d1-a302-c6dc3e3ba82c/4390bbb0-ca77-81d1-a302-c6dc3e3ba82c.mp3" length="6328704" type="audio/mpeg"/>
       <itunes:duration>431</itunes:duration>
-    </item>
-    <item>
-      <title>Real Python - What __init__.py Really Does in a Python Package</title>
-      <guid isPermaLink="false">notion-4390bbb0-ca77-81b3-b2ff-e54dbdab6b37</guid>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4390bbb0-ca77-81b3-b2ff-e54dbdab6b37/4390bbb0-ca77-81b3-b2ff-e54dbdab6b37.mp3" length="4510848" type="audio/mpeg"/>
-      <itunes:duration>271</itunes:duration>
     </item>
   </channel>
 </rss>
