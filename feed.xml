@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>We've Got to Figure Out How to Live Together: Jeanette Sorrell on Messiah, Music, and a Family Secret</title>
+      <guid isPermaLink="false">notion-4460bbb0-ca77-81a8-8ad8-c06b9974228c</guid>
+      <pubDate>Wed, 30 Dec 2026 11:26:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4460bbb0-ca77-81a8-8ad8-c06b9974228c/4460bbb0-ca77-81a8-8ad8-c06b9974228c.mp3" length="5048448" type="audio/mpeg"/>
+      <itunes:duration>316</itunes:duration>
+    </item>
+    <item>
       <title>Build Muscle Without the B.S.: Paul Horn on Size and Strength</title>
       <guid isPermaLink="false">notion-4450bbb0-ca77-81b6-9897-d0d3a64f58ab</guid>
       <pubDate>Tue, 29 Dec 2026 21:37:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4390bbb0-ca77-81ce-9af6-efc10a5e5f32/4390bbb0-ca77-81ce-9af6-efc10a5e5f32.mp3" length="7966848" type="audio/mpeg"/>
       <itunes:duration>472</itunes:duration>
-    </item>
-    <item>
-      <title>Trust but Verify in the Age of AI (CIS Podcast Episode 218, with Dr. Betsy Cooper)</title>
-      <guid isPermaLink="false">notion-4380bbb0-ca77-8169-825d-d51b43fcdf58</guid>
-      <pubDate>Wed, 16 Dec 2026 14:58:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4380bbb0-ca77-8169-825d-d51b43fcdf58/4380bbb0-ca77-8169-825d-d51b43fcdf58.mp3" length="5419392" type="audio/mpeg"/>
-      <itunes:duration>326</itunes:duration>
     </item>
   </channel>
 </rss>
