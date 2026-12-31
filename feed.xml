@@ -19,6 +19,13 @@
       <itunes:duration>320</itunes:duration>
     </item>
     <item>
+      <title>Real Python - How AI Agents Actually Work: LangGraph in Python</title>
+      <guid isPermaLink="false">notion-4470bbb0-ca77-8105-af6d-f380e7450e15</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4470bbb0-ca77-8105-af6d-f380e7450e15/4470bbb0-ca77-8105-af6d-f380e7450e15.mp3" length="4563456" type="audio/mpeg"/>
+      <itunes:duration>288</itunes:duration>
+    </item>
+    <item>
       <title>Building the SANS Internet Storm Center: Johannes Ullrich's Lessons from 26 Years</title>
       <guid isPermaLink="false">notion-4460bbb0-ca77-81e2-93fd-cba596055610</guid>
       <pubDate>Wed, 30 Dec 2026 22:03:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4390bbb0-ca77-81d6-8b06-c55e57fd3635/4390bbb0-ca77-81d6-8b06-c55e57fd3635.mp3" length="7672704" type="audio/mpeg"/>
       <itunes:duration>467</itunes:duration>
-    </item>
-    <item>
-      <title>Every - When You Should Actually Fine-tune Your Own Model</title>
-      <guid isPermaLink="false">notion-4390bbb0-ca77-81ba-b00e-f026069a54bf</guid>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4390bbb0-ca77-81ba-b00e-f026069a54bf/4390bbb0-ca77-81ba-b00e-f026069a54bf.mp3" length="5730048" type="audio/mpeg"/>
-      <itunes:duration>348</itunes:duration>
     </item>
   </channel>
 </rss>
