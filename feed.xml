@@ -12,6 +12,13 @@
       <link>https://tdulkoski.github.io/podcast-feed</link>
     </image>
     <item>
+      <title>Every - Air’s CEO on the Creative Work AI Won’t Finish</title>
+      <guid isPermaLink="false">notion-4470bbb0-ca77-819a-a58c-e89378a72d90</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4470bbb0-ca77-819a-a58c-e89378a72d90/4470bbb0-ca77-819a-a58c-e89378a72d90.mp3" length="5479680" type="audio/mpeg"/>
+      <itunes:duration>320</itunes:duration>
+    </item>
+    <item>
       <title>Building the SANS Internet Storm Center: Johannes Ullrich's Lessons from 26 Years</title>
       <guid isPermaLink="false">notion-4460bbb0-ca77-81e2-93fd-cba596055610</guid>
       <pubDate>Wed, 30 Dec 2026 22:03:00 +0000</pubDate>
@@ -353,13 +360,6 @@
       <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
       <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4390bbb0-ca77-81ba-b00e-f026069a54bf/4390bbb0-ca77-81ba-b00e-f026069a54bf.mp3" length="5730048" type="audio/mpeg"/>
       <itunes:duration>348</itunes:duration>
-    </item>
-    <item>
-      <title>Chris Williamson - How To Turn Your Pain Into Greatness - Sylvester Stallone</title>
-      <guid isPermaLink="false">notion-4390bbb0-ca77-81d1-a302-c6dc3e3ba82c</guid>
-      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-      <enclosure url="https://github.com/tdulkoski/podcast-feed/releases/download/ep-4390bbb0-ca77-81d1-a302-c6dc3e3ba82c/4390bbb0-ca77-81d1-a302-c6dc3e3ba82c.mp3" length="6328704" type="audio/mpeg"/>
-      <itunes:duration>431</itunes:duration>
     </item>
   </channel>
 </rss>
